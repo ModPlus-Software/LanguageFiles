@@ -324,7 +324,7 @@
     <t288>The parameter exists in the project as an instance parameter and cannot be changed to a type parameter</t288>
     <t289>The parameter exists in the project as a type parameter and cannot be changed to an instance parameter</t289>
     <t290>Categories of existing parameters:</t290>
-    <t291>How the category list of a parameter that already exists in the project is changed. With the "Replace" option, parameter values of elements in excluded categories will be lost</t291>
+    <t291>How the category list of a parameter that already exists in the project is changed. For imported parameters, the option is applied as soon as they are added to the table (changing it does not affect parameters already added), for manually created ones - when writing to the model. Parameter values of elements in excluded categories will be lost</t291>
     <t292>Add parameters from another open project or linked file</t292>
     <t293>There are no other open projects or loaded linked files</t293>
     <t294>New</t294>
@@ -761,5 +761,6 @@
     <msg148>Values with errors: {0}. Such cells are outlined in red, the reason is in the cell tooltip</msg148>
     <msg149>Values not written to cells that cannot be changed: {0}</msg149>
     <msg150>The values in the file do not differ from the values in the table</msg150>
+    <msg151>Categories excluded from the parameter binding: {0}</msg151>
   </mprParameters>
 </ModPlus>

@@ -47,5 +47,16 @@ An additional check is performed by type parameters – a pair of similar famili
     <t9>Add to the list families that did not match the standard search for duplicates</t9>
     <t10>On the left side there are the types of the family, on the right – drop-down lists for replacing the type. If the type is not selected in the list, then replacement will not be performed</t10>
     <t11>Clear selection</t11>
+    <h19>Fix duplicates nested in other families</h19>
+    <t12>If a duplicate family is nested in other families, it will be replaced inside those families, and they will be reloaded into the document. Processing may take a long time</t12>
+    <m9>Replacing family "{0}" inside family "{1}": {2}</m9>
+    <m10>Family "{0}" replaced with family "{1}" inside family "{2}"</m10>
+    <e8>Error while replacing family "{0}" inside family "{1}": {2}</e8>
+    <e9>Family "{0}" was not replaced inside family "{1}" because family "{1}" is not editable</e9>
+    <e10>Family "{0}" was not replaced inside family "{1}" because the value of parameter "{2}" cannot be changed</e10>
+    <e11>Family "{0}" was not replaced inside other families because the main family "{1}" is not shared</e11>
+    <e12>Failed to delete family "{0}" because it is nested in other families: {1}</e12>
+    <e13>Family "{0}" was not replaced inside family "{1}" because of multilevel nesting. Related families: {2}</e13>
+    <e14>Failed to delete family "{0}" because other elements would be deleted with it: {1}</e14>
   </mprFamilyDuplicateFixer>
 </ModPlus>
