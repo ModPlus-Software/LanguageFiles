@@ -78,7 +78,7 @@ LanguageFiles/
   ru-RU/ en-US/ ... uz-Latn-UZ/   <- папка на каждый язык
     Common.xml                    <- узел Common (общие строки) и узлы общих модулей
     Revit_mprAlignViews_ru.xml    <- файл одного плагина
-    AutoCAD_mpPrint_ru.xml
+    AutoCAD_mpPlot_ru.xml
     nanoCAD_mncSumArea_ru.xml
     Renga_mrBatchSheetExport_ru.xml
 ```
@@ -92,12 +92,12 @@ LanguageFiles/
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <ModPlus>
-  <mpPrint
+  <mpPlot
     LocalName="Печать"
     Description="Пакетная печать нескольких листов, в том числе из модели">
     <h1>Принтер</h1>
     <msg1>Не отмечено ни одной области печати</msg1>
-  </mpPrint>
+  </mpPlot>
 </ModPlus>
 ```
 
@@ -422,7 +422,7 @@ LanguageFiles/
 3. XAML — провайдеры в ресурсах окна, `XPath` — имя плагина и `Common`:
 
 ```xml
-<XmlDataProvider x:Key="Lang" XPath="ModPlus/mpPrint" />
+<XmlDataProvider x:Key="Lang" XPath="ModPlus/mpPlot" />
 <XmlDataProvider x:Key="LangCommon" XPath="ModPlus/Common" />
 
 <TextBlock Text="{Binding Source={StaticResource Lang}, XPath=h1}" />
