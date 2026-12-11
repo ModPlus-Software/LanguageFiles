@@ -4,7 +4,6 @@
     LocalName="Tracer"
     Description="Tracé par lots avec reconnaissance des cadres de dessin dans l'espace objet">
     <h1>Configuration courante des réglages</h1>
-    <h5>Dossier dans lequel les fichiers de tracé sont enregistrés</h5>
     <h6>Analyser</h6>
     <h7>Rechercher les cadres selon les filtres dans l'espace objet et dans chaque présentation des dessins cochés</h7>
     <h10>Ordre de tri des zones de tracé trouvées et sélectionnées dans le tableau. L'espace objet et chaque présentation ont leur propre ordre</h10>
@@ -35,11 +34,9 @@
     <h48>De combien de millimètres sur le papier la zone peut dépasser le format pour que celui-ci convienne quand même. Également pris en compte lors de la détermination de l'échelle par le cadre</h48>
     <h49>Déterminer par le cadre</h49>
     <h50>Une nouvelle zone de l'espace objet reçoit l'échelle à laquelle son cadre correspond à un format de papier du périphérique, compte tenu de la tolérance. Pour un bloc de cadre, son échelle d'insertion est vérifiée en premier. Si plusieurs échelles conviennent, la plus proche de l'échelle par défaut est choisie, si aucune - l'échelle par défaut est attribuée</h50>
-    <h51>Appliquer à toutes les lignes</h51>
     <h52>Table des styles de tracé :</h52>
-    <h53>Tracé de l'ombrage :</h53>
     <h54>Qualité :</h54>
-    <h55>PPP</h55>
+    <h55>PPP :</h55>
     <h59>Décalage par rapport à l'origine de la zone imprimable</h59>
     <h60>Centrer le tracé</h60>
     <h61>Tracer avec épaisseurs de lignes</h61>
@@ -52,7 +49,7 @@
     <h70>Fermées uniquement</h70>
     <h72>Prendre en compte les cadres de lignes</h72>
     <h74>Prendre en compte les blocs</h74>
-    <h75>Masque de nom</h75>
+    <h75>Masque de nom :</h75>
     <h76>Par exemple, Cadre* - blocs dont le nom commence par "Cadre". * - un nombre quelconque de caractères, ? - un seul caractère quelconque</h76>
     <h78>Si rien n'est coché, il n'y a pas de filtrage</h78>
     <h82>Ignorer les cadres sur les calques désactivés et gelés</h82>
@@ -61,9 +58,9 @@
     <h87>Base :</h87>
     <h92>Supprimer l'attribut</h92>
     <h93>Ajouter un attribut</h93>
-    <h94>Entre les attributs</h94>
-    <h97>Séparateur</h97>
-    <h99>Premier numéro</h99>
+    <h94>Entre les attributs :</h94>
+    <h97>Séparateur :</h97>
+    <h99>Premier numéro :</h99>
     <h100>Numéro de départ et sa longueur : 001 donne 001, 002, 003</h100>
     <h105>Afficher dans le dessin</h105>
     <h106>Créer dans le dessin une présentation avec une fenêtre pour cette zone de tracé</h106>
@@ -87,10 +84,6 @@
     <t14>Papier</t14>
     <t15>Zone imprimable</t15>
     <t16>Aucun</t16>
-    <t17>Au format affiché</t17>
-    <t18>Filaire hérité</t18>
-    <t19>Masqué hérité</t19>
-    <t20>Rendu</t20>
     <t21>Brouillon</t21>
     <t22>Aperçu</t22>
     <t23>Normale</t23>
@@ -154,21 +147,14 @@
     <msg37>Aucune ligne n'est sélectionnée</msg37>
     <msg38>Création d'une présentation</msg38>
     <msg39>La présentation "{0}" a été créée</msg39>
-    <msg40>Les paramètres de tracé supplémentaires ont été appliqués à toutes les lignes</msg40>
     <msg41>Aucune ligne n'est cochée pour le tracé</msg41>
     <msg42>Certaines zones de tracé n'ont pas été incluses dans l'aperçu :</msg42>
     <msg43>Impossible d'ouvrir "{0}" : {1}</msg43>
     <msg44>Zones de tracé tracées : {0}. Fichiers créés : {1}</msg44>
     <msg45>Tracé annulé. {0}</msg45>
-    <msg46>Zones de tracé cochées dans l'espace objet : {0}, dans les présentations : {1}, présentations : {2}.</msg46>
-    <msg47>Dessins : {0}.</msg47>
     <msg48>Rien à tracer</msg48>
     <msg49>Noms de fichiers en double : {0}. Un numéro sera ajouté aux noms en double</msg49>
     <msg50>Ces fichiers existent déjà dans le dossier : {0}</msg50>
-    <msg52>Tracé dans un seul fichier.</msg52>
-    <msg53>Tracé dans un fichier par dessin.</msg53>
-    <msg54>Tracé dans un fichier par format.</msg54>
-    <msg55>Tracé dans des fichiers séparés.</msg55>
     <msg56>Les lignes qui ne peuvent pas être tracées seront ignorées : {0}</msg56>
     <msg57>Réessayer de créer le fichier commun ?</msg57>
     <msg58>Combinaison des PDF</msg58>
@@ -219,20 +205,16 @@
     <err31>Le périphérique de traçage n'a pas de format de papier "{0}"</err31>
     <err32>Le numéro doit être composé de chiffres</err32>
     <err33>Caractères non valides dans le nom de fichier</err33>
-    <h115>Tracer dans</h115>
     <h116>Tracer en PDF dans :</h116>
     <h117>Tracer en DWF/DWFx dans :</h117>
-    <h118>Paramètres de recherche</h118>
-    <h119>Fusion des feuilles</h119>
-    <h120>Nom du fichier PDF fusionné</h120>
-    <h121>Nom du fichier DWF/DWFx fusionné</h121>
+    <h120>Nom du fichier PDF fusionné :</h120>
+    <h121>Nom du fichier DWF/DWFx fusionné :</h121>
     <h122>Imprimante</h122>
     <h123>Dessins :</h123>
     <h124>Filtres :</h124>
     <h125>Ordre :</h125>
     <h126>Format de papier :</h126>
     <h127>Échelle :</h127>
-    <h128>Rotation :</h128>
     <h129>Attributs :</h129>
     <h130>Numéro :</h130>
     <msg73>Ajouter (1), (2), … aux noms des nouveaux fichiers au lieu de remplacer les fichiers existants</msg73>
