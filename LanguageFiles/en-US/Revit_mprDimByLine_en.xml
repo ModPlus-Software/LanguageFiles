@@ -3,7 +3,9 @@
   <mprDimByLine
     LocalName="Dimensions by line"
     Description="Placing dimensions along the specified line"
-    FullDescription="Placing dimensions on the plan or section view along the conditional line formed by two specified points. Elements to be dimensioned and dimensioning methods (center and/or extreme sides) are specified in the working configuration">
+    FullDescription="Placing dimensions on the plan or section view along the conditional line formed by two specified points. Elements to be dimensioned and dimensioning methods (center and/or extreme sides) are specified in the working configuration"
+    LocalName1="Quick dims by line"
+    Description1="Placing dimensions along the specified line without opening the settings window. The last selected configuration and settings are used">
     <h1>Configuration name</h1>
     <h2>Category filter:</h2>
     <h3>Category</h3>
@@ -56,5 +58,23 @@
     <n2>No intersection check</n2>
     <n3>Only in the family editor</n3>
     <n4>Only on Plans</n4>
+    <h37>Add processing option</h37>
+    <h38>First face encountered</h38>
+    <h39>By category</h39>
+    <h40>Processing of elements of the selected category using the general method</h40>
+    <h41>Add processing options using the "+" button</h41>
+    <h42>A large number of processing options with parameter filters may increase the plugin run time</h42>
+    <h43>Add at least one processing option to the configuration</h43>
+    <h44>Fix errors in processing options:</h44>
+    <err1>No category selected</err1>
+    <err2>Only one category can be selected</err2>
+    <err3>There is a dedicated processing option for this category. Use it</err3>
+    <err4>No dimensioning method selected: "At extreme edges" and/or "By center"</err4>
+    <err5>Unknown processing option. The configuration may have been created in a newer version of the plugin</err5>
+    <h45>Current type</h45>
+    <h46>The type was not found in the current document. The current type will be used</h46>
+    <h47>Dimension offset</h47>
+    <h48>The offset is set in sheet units and is scaled by the current view scale. For example, an offset of 10 mm in a 1:100 view moves the dimension line 1000 mm in the model&#x0a;&#x0a;The dimension line is offset to the left of the direction from the first point to the second: points picked from left to right - up, from right to left - down, from bottom to top - to the left, from top to bottom - to the right&#x0a;&#x0a;If specifying the location of the dimension line is enabled, the additional point only defines the offset side</h48>
+    <h49>Pick a point to define the offset side of the dimension line</h49>
   </mprDimByLine>
 </ModPlus>
