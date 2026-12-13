@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModPlus>
+  <mprSchedules
+    LocalName="Schedules"
+    Description="Saving schedule layouts, hiding zero-value columns and editing filters"
+    LocalName1="Schedule Layout"
+    Description1="Adjustment of schedule column widths"
+    LocalName2="Hide Columns"
+    Description2="Hiding zero-value columns in selected schedules"
+    LocalName3="Schedule Filters"
+    Description3="Batch editing of filters in selected schedules">
+    <!-- t: Clean -->
+    <t1>Collect</t1>
+
+    <!-- t: Filter -->
+    <t2>By filter</t2>
+    <t3>Search by value</t3>
+    <t4>Changes will apply to all schedules</t4>
+    <t5>Changes will apply to the checked schedules</t5>
+    <t6>By schedule</t6>
+    <t7>Column settings</t7>
+    <t8>No filter</t8>
+    <t9>Filter not set</t9>
+    <t22>Modified only</t22>
+
+    <!-- t: Format -->
+    <t10>Group schedules by layout</t10>
+    <t11>Preset</t11>
+    <t12>Rename preset</t12>
+    <t13>Delete preset</t13>
+    <t14>Total schedule width:</t14>
+    <t15>Number of columns:</t15>
+    <t16>Save preset</t16>
+    <t17>Apply preset</t17>
+    <t18>Schedule layout</t18>
+    <t19>Width: {0} mm. Number of columns: {1}</t19>
+    <t20>Select matching schedules</t20>
+    <t21>Check schedules with the same number of columns as the selected preset</t21>
+
+    <!-- msg: Clean -->
+    <msg1>Collecting schedules...</msg1>
+    <msg2>No schedules with visible columns containing only zeros were found</msg2>
+
+    <!-- msg: Filter -->
+    <msg3>Invalid filter value</msg3>
+    <msg4>The checked schedules have no filters</msg4>
+    <msg5>Check schedules on the left</msg5>
+
+    <!-- msg: Format -->
+    <msg6>Enter a new preset name</msg6>
+    <msg7>Add a preset</msg7>
+
+    <!-- ft: FilterTypeConverter -->
+    <ft1>parameter exists</ft1>
+    <ft2>equals</ft2>
+    <ft3>does not equal</ft3>
+    <ft4>is greater than</ft4>
+    <ft5>is greater than or equal to</ft5>
+    <ft6>is less than</ft6>
+    <ft7>is less than or equal to</ft7>
+    <ft8>contains</ft8>
+    <ft9>does not contain</ft9>
+    <ft10>begins with</ft10>
+    <ft11>does not begin with</ft11>
+    <ft12>ends with</ft12>
+    <ft13>does not end with</ft13>
+    <ft14>is associated with</ft14>
+    <ft15>is not associated with</ft15>
+    <ft16>has a value</ft16>
+    <ft17>has no value</ft17>
+
+    <!-- ht: Filter -->
+    <ht1>Status</ht1>
+    <ht2>Condition</ht2>
+    <ht3>Used in</ht3>
+    <ht4>Schedule</ht4>
+
+    <!-- ht: Format -->
+    <ht5>Column {0}</ht5>
+  </mprSchedules>
+</ModPlus>
