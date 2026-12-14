@@ -4,27 +4,38 @@
     LocalName="Meshes"
     Description="Selection and calculation of the mass of rebar according to normative documents">
     <kg>kg</kg>
+    <!-- todo remove after 2.2.4.0 -->
     <mm>mm</mm>
     <insert>Insert</insert>
+    <!-- todo remove after 2.2.4.0 -->
     <h1>Meshes</h1>
     <h2>GOST 23279-2012</h2>
     <h3>Mesh type</h3>
     <h4>Roll</h4>
     <h5>Image</h5>
+    <!-- todo remove after 2.2.4.0 start -->
     <h6>Mesh width (b)</h6>
     <h7>Mesh length (l)</h7>
+    <!-- todo remove after 2.2.4.0 end -->
     <h8>Diameter of bars</h8>
+    <!-- todo remove after 2.2.4.0 start -->
     <h9>Longitudinal (d)</h9>
     <h10>Transverse (d1)</h10>
+    <!-- todo remove after 2.2.4.0 end -->
     <h11>Step bars</h11>
+    <!-- todo remove after 2.2.4.0 start -->
     <h12>Longitudinal (s1)</h12>
     <h13>Transverse (s)</h13>
+    <!-- todo remove after 2.2.4.0 end -->
     <h14>Rebar releases</h14>
+    <!-- todo remove after 2.2.4.0 start -->
     <h15>Longitudinal (a1,a2)</h15>
     <h16>Transverse (a)</h16>
+    <!-- todo remove after 2.2.4.0 end -->
     <h17>Mesh weight:</h17>
     <h18>Rounding the mass</h18>
     <h19>GOST 8478-81</h19>
+    <!-- todo remove after 2.2.4.0 start -->
     <h20>Mesh type by dimensional accuracy</h20>
     <h21>Mesh width – 2350 mm</h21>
     <h22>Main step (s)</h22>
@@ -33,7 +44,9 @@
     <h25>Break mesh width by the number of steps</h25>
     <h26>s or (s)+s2</h26>
     <h27>Mesh length L=</h27>
+    <!-- todo remove after 2.2.4.0 end -->
     <h28>Series 1.410-3</h28>
+    <!-- todo remove after 2.2.4.0 start -->
     <h29>Mesh type: working reinforcement</h29>
     <h30>Diameter ratio</h30>
     <h31>of bars (d1/d2)</h31>
@@ -60,8 +73,10 @@
     <h52>The additional step of the transverse bars in heavy meshes of type 2,3 is not allowed!</h52>
     <h53>The additional step of the transverse bars in the light meshes should be from 50 to 250 mm in multiples of 10 mm!</h53>
     <h54>Not all data is entered correctly! Continue?</h54>
+    <!-- todo remove after 2.2.4.0 end -->
     <h55>Normal accuracy</h55>
     <h56>Increased accuracy</h56>
+    <!-- todo remove after 2.2.4.0 start -->
     <h57>Invalid mesh length!</h57>
     <h58>in one direction</h58>
     <h59>in two directions</h59>
@@ -69,5 +84,31 @@
     <h61>The width of mesh should be no more than</h61>
     <h62>The length of mesh must be at least</h62>
     <h63>The length of mesh should be no more than</h63>
+    <!-- todo remove after 2.2.4.0 end -->
+    <h64>Standard</h64>
+    <h65>Longitudinal</h65>
+    <h66>Transverse</h66>
+    <h67>Diameter combination</h67>
+    <h68>Reinforcement classes</h68>
+    <t1>Heavy. In the longitudinal direction</t1>
+    <t2>Heavy. In two directions</t2>
+    <t3>Heavy. In the transverse direction</t3>
+    <t4>Light. Across the full width</t4>
+    <t5>Light. With offset</t5>
+    <t6>In one direction</t6>
+    <t7>In two directions</t7>
+    <e1>Width {0} mm is not divisible by the longitudinal bar step {1} mm: {2} mm remain. A heavy mesh does not allow an additional step.</e1>
+    <e2>Length {0} mm is not divisible by the transverse bar step {1} mm: {2} mm remain. A heavy mesh does not allow an additional step.</e2>
+    <e3>The additional step of longitudinal bars {0} mm is outside the range from {1} mm to the main step {2} mm.</e3>
+    <e4>The additional step of transverse bars {0} mm is outside the range from {1} mm to the main step {2} mm.</e4>
+    <e5>The additional step of longitudinal bars {0} mm is not a multiple of {1} mm.</e5>
+    <e6>The additional step of transverse bars {0} mm is not a multiple of {1} mm.</e6>
+    <e7>A mesh with longitudinal reinforcement {0} mm in diameter cannot be supplied in a roll.</e7>
+    <e8>The step {0} mm is not provided for by the standard.</e8>
+    <e9>The length {0} mm minus the releases {1} mm is not divisible by the step {2} mm.</e9>
+    <e10>For the mesh {0}x{1} the series does not provide any diameter combination.</e10>
+    <e11>The width {0} mm is less than the sum of the transverse bar releases {1} mm — there is no such mesh.</e11>
+    <e12>The length {0} mm is less than the sum of the longitudinal bar releases {1} mm — there is no such mesh.</e12>
+    <msg13>There is no image for this mesh type.</msg13>
   </mpMeshes>
 </ModPlus>
