@@ -4,7 +4,6 @@
     LocalName="Batch object modification"
     Description="Select, modify or delete objects by type and properties, including objects in blocks">
     <h1>Configuration from a newer version of the plugin</h1>
-    <h2>{0} (copy)</h2>
     <h3>Rule application results</h3>
     <h4>Transformation</h4>
     <h5>Deletion</h5>
@@ -23,49 +22,39 @@
     <h18>Applying rules</h18>
     <h19>Create missing layers</h19>
     <h20>Change layer last</h20>
-    <h21>Undo all changes on the first error</h21>
+    <h21>Undo all changes if an error occurs</h21>
     <h22>Rules</h22>
     <h23>Apply to entire model</h23>
     <h24>Select objects and apply</h24>
     <h25>Apply to block contents</h25>
-    <h26>Include nested blocks</h26>
-    <h27>Object handle</h27>
+    <h26>Modify the contents of nested blocks</h26>
+    <h27>Object code (Handle)</h27>
     <h28>Selection</h28>
     <h29>NOT</h29>
-    <tip1>Drag a condition or group between rows or onto a group header.</tip1>
-    <tip2>Choose a color from the AutoCAD palette</tip2>
-    <tip3>No background</tip3>
-    <tip4>Fill in the conditions in this group using the selected object.</tip4>
+    <tip3>Set the property to "No background"</tip3>
+    <tip4>Fill in the conditions in this group with property values from the selected object</tip4>
     <tip5>Delete group</tip5>
-    <tip6>Model space uses world coordinates. Objects inside a block use the coordinates of the containing block.</tip6>
+    <tip6>Model space uses world coordinates. Objects inside a block use the coordinates of the containing block</tip6>
     <tip7>Remove condition</tip7>
-    <tip8>Enable or temporarily disable the action</tip8>
-    <tip9>Drag to reorder properties</tip9>
     <tip10>Remove property</tip10>
-    <tip11>Drag to reorder steps</tip11>
     <tip12>Remove step</tip12>
-    <tip13>A positive angle rotates the object counterclockwise</tip13>
-    <tip14>Adjust the height of the "Conditions" and "Actions" sections.</tip14>
-    <tip15>Fill in property values from the selected object.</tip15>
-    <tip16>Steps run from top to bottom after property changes. You can change the layer last, after the transformation. Nested objects use block coordinates.</tip16>
-    <tip17>If any objects are found, the window closes and the objects remain selected. For nested objects and attributes, the block reference is selected.</tip17>
-    <tip18>Delete matching objects. All other actions on these objects are skipped, including those in other rules. Action settings are retained.</tip18>
-    <tip19>The layer is created when you first assign it to an object.</tip19>
-    <tip20>This lets you change properties and transform the object before moving it to a locked layer.</tip20>
+    <tip13>You can enter a positive or negative angle. Positive angles rotate the object counterclockwise</tip13>
+    <tip15>Change the specified properties of all objects that meet the conditions</tip15>
+    <tip16>Move and rotate objects that meet the conditions. This action runs after property changes</tip16>
+    <tip17>If any objects meet the conditions, the window closes and those objects are selected. For nested objects and block attributes, the block reference is selected</tip17>
+    <tip18>Objects that meet the conditions are deleted. All other actions on these objects are skipped, including actions from other rules</tip18>
+    <tip20>This lets you change properties and transform the object before moving it to a locked layer</tip20>
     <tip21>Add rule</tip21>
     <tip22>Duplicate rule</tip22>
     <tip23>Move rule up</tip23>
     <tip24>Move rule down</tip24>
     <tip25>Delete rule</tip25>
-    <tip26>Priority is determined separately for each property and action. A more specific type takes precedence, such as "Line" over "All objects". For the same type, a rule with conditions takes precedence. If priorities are equal, the lower rule in the list wins.</tip26>
-    <tip27>Drag to reorder rules</tip27>
-    <tip28>Run this rule</tip28>
-    <tip29>Adjust the width of the rule list</tip29>
-    <tip30>All objects in model space are selected for processing. Objects in paper space are excluded.</tip30>
-    <tip31>Changes to a block definition affect all its references. Block contents include attribute definitions and their default text.</tip31>
-    <tip32>Attributes are always checked. Their text changes only in selected block references. Other properties may change in all references to the block.</tip32>
-    <tip33>Also process the contents of blocks nested inside other blocks.</tip33>
-    <tip34>Some changes may be skipped after moving an object to a locked layer. Enable "Change layer last".</tip34>
+    <tip26>When several rules use the same types of conditions or actions, the following priorities apply:&#10;1. A more specific object type takes precedence. For example, "Line" takes precedence over "All objects"&#10;2. A rule with conditions takes precedence over one without conditions&#10;3. The order of the rules in the list breaks any remaining ties</tip26>
+    <tip30>Apply the rules to all objects in model space that meet the conditions. Objects in paper space are excluded</tip30>
+    <tip31>Changes to a block definition affect all its references. With this option enabled, changing the text of a block attribute also changes its default text</tip31>
+    <tip33>If blocks are nested several levels deep, blocks at every level are processed</tip33>
+    <tip34>Some changes may be skipped after moving an object to a locked layer. Enable "Change layer last"</tip34>
+    <tip35>Fill in the listed property values from the selected object</tip35>
     <t1>Text style</t1>
     <t2>Tag</t2>
     <t3>Block name</t3>
@@ -233,15 +222,15 @@
     <t165>{0} (not in the drawing)</t165>
     <t166>None selected</t166>
     <t167>Contrast</t167>
-    <msg1>Some configurations were created in a newer version of the plugin. Saving may cause data loss. If you choose "No", the window will close without saving any configurations. Save anyway?</msg1>
-    <msg2>Configuration "{0}" has been added. Update the plugin to edit or apply it. Saving it in this version may cause data loss.</msg2>
+    <msg1>The list includes configurations created in a newer version of the plugin. Saving may cause data loss. If you select "No", the window will close without saving any configurations. Save anyway?</msg1>
+    <msg2>Configuration "{0}" has been added. Update the plugin to edit or apply it. Some data may be lost if you save it in the current version</msg2>
     <msg3>Select the object to copy values from</msg3>
     <msg4>Values copied from the object</msg4>
     <msg5>Fields skipped: {0}</msg5>
-    <msg6>Fields skipped: {0}. The object lacks the required properties, the properties could not be read, or their values cannot be applied.</msg6>
+    <msg6>Fields skipped: {0}. The object lacks the required properties, the properties could not be read, or their values cannot be applied</msg6>
     <msg7>Changes rolled back</msg7>
     <msg8>Modified: {0}</msg8>
-    <msg9>All changes were rolled back because an error occurred while applying the rules.</msg9>
+    <msg9>All changes were rolled back because an error occurred while applying the rules</msg9>
     <msg10>Objects modified: {0}, blocks processed: {1}</msg10>
     <msg11>Skipped: {0}</msg11>
     <msg12>Skipped on locked layers: {0}</msg12>
@@ -250,43 +239,43 @@
     <msg15>No objects found</msg15>
     <msg16>Last run · {0}</msg16>
     <msg17>A rule without conditions applies to all objects of the specified type</msg17>
-    <msg18>Add the properties you want to change.</msg18>
-    <msg19>Add a move or rotation.</msg19>
-    <msg20>These settings apply to all configurations.</msg20>
-    <msg21>This configuration was created in a newer version of the plugin. Update the plugin to edit or apply it.</msg21>
-    <msg22>Add your first rule.</msg22>
+    <msg18>Add the properties you want to change</msg18>
+    <msg19>Add a move or rotation</msg19>
+    <msg20>These settings apply to all configurations</msg20>
+    <msg21>This configuration was created in a newer version of the plugin. Update the plugin to edit or apply it</msg21>
+    <msg22>Add your first rule</msg22>
     <msg23>Create or select a configuration</msg23>
     <msg24>Target layer is locked</msg24>
-    <err1>Multiline attributes support only multiline text justification options.</err1>
+    <err1>Multiline attributes support only multiline text justification options</err1>
     <err2>Unknown axis</err2>
     <err3>Rules with errors cannot be applied</err3>
-    <err4>The configurations were not saved. Some were created in a newer version of the plugin. Saving them could cause data loss.</err4>
-    <err5>Update the plugin to apply this configuration.</err5>
-    <err6>Correct the errors in the rules before applying them.</err6>
+    <err4>The configurations were not saved. Some were created in a newer version of the plugin. Saving them could cause data loss</err4>
+    <err5>Update the plugin to apply this configuration</err5>
+    <err6>Correct the errors in the rules before applying them</err6>
     <err7>Layer "{0}" is locked</err7>
-    <err8>This object type is unavailable.</err8>
-    <err9>A rule without conditions for this type already exists higher in the list.</err9>
-    <err10>This property is unavailable for the selected object type.</err10>
-    <err11>This action is already in this rule.</err11>
-    <err12>This property is already set in this rule.</err12>
-    <err13>The value is not valid for this property.</err13>
+    <err8>This object type is unavailable</err8>
+    <err9>A rule without conditions for this type already exists higher in the list</err9>
+    <err10>This property is unavailable for the selected object type</err10>
+    <err11>This action is already in this rule</err11>
+    <err12>This property is already set in this rule</err12>
+    <err13>The value is not valid for this property</err13>
     <err14>No name specified</err14>
     <err15>The value must be greater than zero</err15>
-    <err16>The value must be nonzero.</err16>
-    <err17>The value is outside the allowed range.</err17>
+    <err16>The value must be nonzero</err16>
+    <err17>The value is outside the allowed range</err17>
     <err18>Unknown group operator</err18>
-    <err19>The selected operator cannot be used with this property.</err19>
-    <err20>Incorrect number of values.</err20>
-    <err21>Add a condition or remove the empty group.</err21>
-    <err22>This reference point is unavailable for the selected object type.</err22>
+    <err19>The selected operator cannot be used with this property</err19>
+    <err20>Incorrect number of values</err20>
+    <err21>Add a condition or remove the empty group</err21>
+    <err22>This reference point is unavailable for the selected object type</err22>
     <err23>Select the X, Y or Z axis</err23>
     <err24>Invalid layer name "{0}"</err24>
     <err25>The value must be an integer</err25>
-    <err26>Maximum number of actions of this kind per rule: {0}.</err26>
+    <err26>Maximum number of actions of this kind per rule: {0}</err26>
     <err27>Layer "{0}" does not exist in the drawing</err27>
     <err28>Linetype "{0}" does not exist in the drawing</err28>
     <err29>Text style "{0}" does not exist in the drawing</err29>
-    <err30>Hatch pattern "{0}" was not found.</err30>
+    <err30>Hatch pattern "{0}" was not found</err30>
     <err31>Dimension style "{0}" does not exist in the drawing</err31>
     <err32>Multileader style "{0}" does not exist in the drawing</err32>
     <err33>Multiline style "{0}" does not exist in the drawing</err33>

@@ -4,7 +4,6 @@
     LocalName="Modification d'objets par lots"
     Description="Sélectionner, modifier ou supprimer des objets selon leur type et leurs propriétés, y compris dans les blocs">
     <h1>Configuration issue d'une version plus récente du plugin</h1>
-    <h2>{0} (copie)</h2>
     <h3>Résultat de l'application des règles</h3>
     <h4>Transformation</h4>
     <h5>Suppression</h5>
@@ -23,49 +22,39 @@
     <h18>Application des règles</h18>
     <h19>Créer les calques manquants</h19>
     <h20>Changer le calque en dernier</h20>
-    <h21>Annuler toutes les modifications dès la première erreur</h21>
+    <h21>Annuler toutes les modifications en cas d'erreur</h21>
     <h22>Règles</h22>
     <h23>Appliquer à tout le modèle</h23>
     <h24>Sélectionner les objets et appliquer</h24>
     <h25>Appliquer au contenu des blocs</h25>
-    <h26>Inclure les blocs imbriqués</h26>
-    <h27>Identificateur d'objet</h27>
+    <h26>Modifier le contenu des blocs imbriqués</h26>
+    <h27>Code de l'objet (Handle)</h27>
     <h28>Sélection</h28>
     <h29>NON</h29>
-    <tip1>Faites glisser une condition ou un groupe entre les lignes ou sur un en-tête de groupe.</tip1>
-    <tip2>Choisissez une couleur dans la palette AutoCAD</tip2>
-    <tip3>Sans arrière-plan</tip3>
-    <tip4>Renseignez les conditions du groupe à partir de l'objet sélectionné.</tip4>
+    <tip3>Définir la propriété sur "Sans arrière-plan"</tip3>
+    <tip4>Remplir les conditions du groupe avec les valeurs des propriétés de l'objet sélectionné</tip4>
     <tip5>Supprimer le groupe</tip5>
-    <tip6>Dans l'espace objet, les coordonnées sont celles du système général. Dans un bloc, elles sont celles du bloc contenant l'objet.</tip6>
+    <tip6>Dans l'espace objet, les coordonnées sont celles du système général. Dans un bloc, elles sont celles du bloc contenant l'objet</tip6>
     <tip7>Supprimer la condition</tip7>
-    <tip8>Activez ou désactivez temporairement l'action</tip8>
-    <tip9>Faites glisser pour réorganiser les propriétés</tip9>
     <tip10>Supprimer la propriété</tip10>
-    <tip11>Faites glisser pour réorganiser les étapes</tip11>
     <tip12>Supprimer l'étape</tip12>
-    <tip13>Un angle positif fait tourner l'objet dans le sens antihoraire</tip13>
-    <tip14>Ajustez la hauteur des sections "Conditions" et "Actions".</tip14>
-    <tip15>Renseignez les valeurs des propriétés à partir de l'objet sélectionné.</tip15>
-    <tip16>Les étapes s'exécutent de haut en bas après la modification des propriétés. Vous pouvez changer le calque en dernier, après la transformation. Les objets imbriqués utilisent les coordonnées du bloc.</tip16>
-    <tip17>Si des objets sont trouvés, la fenêtre se ferme et ils restent sélectionnés. Pour les objets imbriqués et les attributs, la référence de bloc est sélectionnée.</tip17>
-    <tip18>Supprimez les objets correspondants. Les autres actions sur ces objets sont ignorées, même celles d'autres règles. Les réglages des actions sont conservés.</tip18>
-    <tip19>Le calque est créé lors de sa première affectation à un objet.</tip19>
-    <tip20>Vous pouvez ainsi modifier les propriétés et transformer l'objet avant de le placer sur un calque verrouillé.</tip20>
+    <tip13>Vous pouvez saisir des angles positifs ou négatifs. Les angles positifs font pivoter l'objet dans le sens inverse des aiguilles d'une montre</tip13>
+    <tip15>Modifier les propriétés indiquées de tous les objets qui remplissent les conditions</tip15>
+    <tip16>Déplacer et faire pivoter les objets qui remplissent les conditions. Cette action est exécutée après la modification des propriétés</tip16>
+    <tip17>Si des objets remplissent les conditions, la fenêtre se ferme et ces objets sont sélectionnés. Pour les objets imbriqués et les attributs de bloc, c'est la référence de bloc qui est sélectionnée</tip17>
+    <tip18>Les objets qui remplissent les conditions sont supprimés. Aucune autre action ne leur est appliquée, même si elle est définie dans une autre règle</tip18>
+    <tip20>Vous pouvez ainsi modifier les propriétés et transformer l'objet avant de le placer sur un calque verrouillé</tip20>
     <tip21>Ajouter une règle</tip21>
     <tip22>Dupliquer la règle</tip22>
     <tip23>Monter la règle</tip23>
     <tip24>Descendre la règle</tip24>
     <tip25>Supprimer la règle</tip25>
-    <tip26>La priorité est définie pour chaque propriété et chaque action. Le type le plus précis est prioritaire, par exemple "Ligne" sur "Tous les objets". À type égal, la règle avec conditions est prioritaire. À priorité égale, la règle la plus basse dans la liste s'applique.</tip26>
-    <tip27>Faites glisser pour réorganiser les règles</tip27>
-    <tip28>Exécuter la règle</tip28>
-    <tip29>Modifier la largeur de la liste des règles</tip29>
-    <tip30>Tous les objets de l'espace objet sont sélectionnés pour le traitement. Les objets de l'espace papier sont exclus.</tip30>
-    <tip31>Les modifications apportées à la définition d'un bloc affectent toutes ses références. Le contenu du bloc inclut les définitions d'attributs et leur texte par défaut.</tip31>
-    <tip32>Les attributs sont toujours vérifiés. Leur texte change uniquement dans les références de bloc sélectionnées. Les autres propriétés peuvent changer dans toutes les références du bloc.</tip32>
-    <tip33>Traitez également le contenu des blocs imbriqués dans d'autres blocs.</tip33>
-    <tip34>Certaines modifications risquent d'être ignorées après le passage sur un calque verrouillé. Activez "Changer le calque en dernier".</tip34>
+    <tip26>Lorsque plusieurs règles utilisent les mêmes types de conditions ou d'actions, les priorités suivantes s'appliquent :&#10;1. Le type d'objet le plus précis est prioritaire. Par exemple, "Ligne" est prioritaire sur "Tous les objets"&#10;2. Une règle avec conditions est prioritaire sur une règle sans conditions&#10;3. En cas d'égalité, l'ordre des règles dans la liste détermine la priorité</tip26>
+    <tip30>Appliquer les règles à tous les objets de l'espace objet qui remplissent les conditions. Les objets de l'espace papier sont exclus</tip30>
+    <tip31>Les modifications apportées à la définition d'un bloc s'appliquent à toutes ses références. Si cette option est activée, la modification du texte d'un attribut de bloc modifie également son texte par défaut</tip31>
+    <tip33>Si les blocs sont imbriqués sur plusieurs niveaux, les blocs de tous les niveaux sont traités</tip33>
+    <tip34>Certaines modifications risquent d'être ignorées après le passage sur un calque verrouillé. Activez "Changer le calque en dernier"</tip34>
+    <tip35>Remplir la liste avec les valeurs des propriétés de l'objet sélectionné</tip35>
     <t1>Style de texte</t1>
     <t2>Étiquette</t2>
     <t3>Nom du bloc</t3>
@@ -233,15 +222,15 @@
     <t165>{0} (absent du dessin)</t165>
     <t166>Aucune sélection</t166>
     <t167>Contraste</t167>
-    <msg1>Certaines configurations ont été créées dans une version plus récente du plugin. Des données risquent d'être perdues à l'enregistrement. Si vous choisissez "Non", la fenêtre se fermera sans enregistrer aucune configuration. Enregistrer quand même ?</msg1>
-    <msg2>La configuration "{0}" a été ajoutée. Mettez le plugin à jour pour la modifier ou l'appliquer. L'enregistrement dans cette version peut entraîner une perte de données.</msg2>
+    <msg1>La liste contient des configurations créées avec une version plus récente du plugin. Des données risquent d'être perdues à l'enregistrement. Si vous choisissez "Non", la fenêtre se fermera sans enregistrer de configuration. Enregistrer quand même ?</msg1>
+    <msg2>La configuration "{0}" a été ajoutée. Mettez le plugin à jour pour la modifier ou l'appliquer. Certaines données risquent d'être perdues si vous l'enregistrez avec la version actuelle</msg2>
     <msg3>Sélectionnez l'objet dont vous souhaitez copier les valeurs</msg3>
     <msg4>Valeurs copiées depuis l'objet</msg4>
     <msg5>Champs ignorés : {0}</msg5>
-    <msg6>Champs ignorés : {0}. Les propriétés requises sont absentes de l'objet, illisibles ou leurs valeurs ne peuvent pas être appliquées.</msg6>
+    <msg6>Champs ignorés : {0}. Les propriétés requises sont absentes de l'objet, illisibles ou leurs valeurs ne peuvent pas être appliquées</msg6>
     <msg7>Modifications annulées</msg7>
     <msg8>Objets modifiés : {0}</msg8>
-    <msg9>Toutes les modifications ont été annulées à la suite d'une erreur lors de l'application des règles.</msg9>
+    <msg9>Toutes les modifications ont été annulées à la suite d'une erreur lors de l'application des règles</msg9>
     <msg10>Objets modifiés : {0}, blocs traités : {1}</msg10>
     <msg11>Objets ignorés : {0}</msg11>
     <msg12>Objets ignorés sur les calques verrouillés : {0}</msg12>
@@ -250,43 +239,43 @@
     <msg15>Aucun objet trouvé</msg15>
     <msg16>Dernière exécution · {0}</msg16>
     <msg17>Une règle sans condition s'applique à tous les objets du type indiqué</msg17>
-    <msg18>Ajoutez les propriétés à modifier.</msg18>
-    <msg19>Ajoutez un déplacement ou une rotation.</msg19>
-    <msg20>Ces réglages s'appliquent à toutes les configurations.</msg20>
-    <msg21>Cette configuration a été créée dans une version plus récente du plugin. Mettez le plugin à jour pour la modifier ou l'appliquer.</msg21>
-    <msg22>Ajoutez votre première règle.</msg22>
+    <msg18>Ajoutez les propriétés à modifier</msg18>
+    <msg19>Ajoutez un déplacement ou une rotation</msg19>
+    <msg20>Ces paramètres s'appliquent à toutes les configurations</msg20>
+    <msg21>Cette configuration a été créée dans une version plus récente du plugin. Mettez le plugin à jour pour la modifier ou l'appliquer</msg21>
+    <msg22>Ajoutez votre première règle</msg22>
     <msg23>Créez ou sélectionnez une configuration</msg23>
     <msg24>Le calque cible est verrouillé</msg24>
-    <err1>Seules les options de justification du texte multiligne sont disponibles pour les attributs multilignes.</err1>
+    <err1>Seules les options de justification du texte multiligne sont disponibles pour les attributs multilignes</err1>
     <err2>Axe inconnu</err2>
     <err3>Impossible d'appliquer des règles contenant des erreurs</err3>
-    <err4>Les configurations n'ont pas été enregistrées. Certaines ont été créées dans une version plus récente du plugin. Leur enregistrement pourrait entraîner une perte de données.</err4>
-    <err5>Mettez le plugin à jour pour appliquer cette configuration.</err5>
-    <err6>Corrigez les erreurs dans les règles avant de les appliquer.</err6>
+    <err4>Les configurations n'ont pas été enregistrées. Certaines ont été créées dans une version plus récente du plugin. Leur enregistrement pourrait entraîner une perte de données</err4>
+    <err5>Mettez le plugin à jour pour appliquer cette configuration</err5>
+    <err6>Corrigez les erreurs dans les règles avant de les appliquer</err6>
     <err7>Le calque "{0}" est verrouillé</err7>
-    <err8>Ce type d'objet est indisponible.</err8>
-    <err9>Une règle sans condition pour ce type figure déjà plus haut dans la liste.</err9>
-    <err10>Cette propriété n'est pas disponible pour le type d'objet sélectionné.</err10>
-    <err11>Cette règle contient déjà cette action.</err11>
-    <err12>Cette propriété est déjà définie dans cette règle.</err12>
-    <err13>La valeur ne convient pas à cette propriété.</err13>
+    <err8>Ce type d'objet est indisponible</err8>
+    <err9>Une règle sans condition pour ce type figure déjà plus haut dans la liste</err9>
+    <err10>Cette propriété n'est pas disponible pour le type d'objet sélectionné</err10>
+    <err11>Cette règle contient déjà cette action</err11>
+    <err12>Cette propriété est déjà définie dans cette règle</err12>
+    <err13>La valeur ne convient pas à cette propriété</err13>
     <err14>Nom non spécifié</err14>
     <err15>La valeur doit être supérieure à zéro</err15>
-    <err16>La valeur doit être différente de zéro.</err16>
-    <err17>La valeur est hors de la plage autorisée.</err17>
+    <err16>La valeur doit être différente de zéro</err16>
+    <err17>La valeur est hors de la plage autorisée</err17>
     <err18>Opérateur de groupe inconnu</err18>
-    <err19>L'opérateur sélectionné ne peut pas être utilisé avec cette propriété.</err19>
-    <err20>Nombre de valeurs incorrect.</err20>
-    <err21>Ajoutez une condition ou supprimez le groupe vide.</err21>
-    <err22>Ce point de référence n'est pas disponible pour le type d'objet sélectionné.</err22>
+    <err19>L'opérateur sélectionné ne peut pas être utilisé avec cette propriété</err19>
+    <err20>Nombre de valeurs incorrect</err20>
+    <err21>Ajoutez une condition ou supprimez le groupe vide</err21>
+    <err22>Ce point de référence n'est pas disponible pour le type d'objet sélectionné</err22>
     <err23>Sélectionnez l'axe X, Y ou Z</err23>
     <err24>Nom de calque incorrect "{0}"</err24>
     <err25>La valeur doit être un entier</err25>
-    <err26>Nombre maximal d'actions de ce type par règle : {0}.</err26>
+    <err26>Nombre maximal d'actions de ce type par règle : {0}</err26>
     <err27>Le calque "{0}" n'existe pas dans le dessin</err27>
     <err28>Le type de ligne "{0}" n'existe pas dans le dessin</err28>
     <err29>Le style de texte "{0}" n'existe pas dans le dessin</err29>
-    <err30>Le motif de hachures "{0}" est introuvable.</err30>
+    <err30>Le motif de hachures "{0}" est introuvable</err30>
     <err31>Le style de cote "{0}" n'existe pas dans le dessin</err31>
     <err32>Le style de ligne de repère multiple "{0}" n'existe pas dans le dessin</err32>
     <err33>Le style de multiligne "{0}" n'existe pas dans le dessin</err33>

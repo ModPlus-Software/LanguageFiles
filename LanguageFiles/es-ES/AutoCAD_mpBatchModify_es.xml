@@ -4,7 +4,6 @@
     LocalName="Modificación de objetos por lotes"
     Description="Seleccionar, modificar o eliminar objetos por tipo y propiedades, incluidos los objetos de bloques">
     <h1>Configuración de una versión más reciente del complemento</h1>
-    <h2>{0} (copia)</h2>
     <h3>Resultado de la aplicación de reglas</h3>
     <h4>Transformación</h4>
     <h5>Eliminación</h5>
@@ -23,49 +22,39 @@
     <h18>Aplicación de reglas</h18>
     <h19>Crear capas que falten</h19>
     <h20>Cambiar la capa al final</h20>
-    <h21>Deshacer todos los cambios al primer error</h21>
+    <h21>Deshacer todos los cambios si se produce un error</h21>
     <h22>Reglas</h22>
     <h23>Aplicar a todo el modelo</h23>
     <h24>Seleccionar objetos y aplicar</h24>
     <h25>Aplicar al contenido de los bloques</h25>
-    <h26>Incluir bloques anidados</h26>
-    <h27>Identificador de objeto</h27>
+    <h26>Modificar el contenido de los bloques anidados</h26>
+    <h27>Código del objeto (Handle)</h27>
     <h28>Selección</h28>
     <h29>NO</h29>
-    <tip1>Arrastre una condición o un grupo entre filas o al encabezado de un grupo.</tip1>
-    <tip2>Elija un color de la paleta de AutoCAD</tip2>
-    <tip3>Sin fondo</tip3>
-    <tip4>Rellene las condiciones del grupo con los valores del objeto seleccionado.</tip4>
+    <tip3>Establecer la propiedad en "Sin fondo"</tip3>
+    <tip4>Rellenar las condiciones del grupo con los valores de las propiedades del objeto seleccionado</tip4>
     <tip5>Eliminar grupo</tip5>
-    <tip6>En el espacio modelo se usan las coordenadas universales. Dentro de un bloque se usan las coordenadas del bloque contenedor.</tip6>
+    <tip6>En el espacio modelo se usan las coordenadas universales. Dentro de un bloque se usan las coordenadas del bloque contenedor</tip6>
     <tip7>Eliminar condición</tip7>
-    <tip8>Active o desactive temporalmente la acción</tip8>
-    <tip9>Arrastre para cambiar el orden de las propiedades</tip9>
     <tip10>Eliminar propiedad</tip10>
-    <tip11>Arrastre para cambiar el orden de los pasos</tip11>
     <tip12>Eliminar paso</tip12>
-    <tip13>Un ángulo positivo gira el objeto en sentido antihorario</tip13>
-    <tip14>Ajuste la altura de las secciones "Condiciones" y "Acciones".</tip14>
-    <tip15>Rellene los valores de las propiedades a partir del objeto seleccionado.</tip15>
-    <tip16>Los pasos se ejecutan de arriba abajo tras cambiar las propiedades. Puede cambiar la capa al final, tras la transformación. Los objetos anidados usan las coordenadas del bloque.</tip16>
-    <tip17>Si se encuentran objetos, la ventana se cierra y los objetos permanecen seleccionados. Para objetos anidados y atributos se selecciona la referencia a bloque.</tip17>
-    <tip18>Elimine los objetos que cumplan las condiciones. Se omiten las demás acciones sobre estos objetos, incluso las de otras reglas. Se conservan los ajustes de las acciones.</tip18>
-    <tip19>La capa se crea la primera vez que se asigna a un objeto.</tip19>
-    <tip20>Permite modificar las propiedades y transformar el objeto antes de trasladarlo a una capa bloqueada.</tip20>
+    <tip13>Se pueden introducir ángulos positivos y negativos. Los ángulos positivos giran el objeto en sentido antihorario</tip13>
+    <tip15>Modificar las propiedades indicadas de todos los objetos que cumplan las condiciones</tip15>
+    <tip16>Desplazar y girar los objetos que cumplan las condiciones. Esta acción se ejecuta después de modificar las propiedades</tip16>
+    <tip17>Si se encuentran objetos que cumplan las condiciones, se cerrará la ventana y se seleccionarán esos objetos. En el caso de los objetos anidados y los atributos de bloque, se seleccionará la referencia a bloque</tip17>
+    <tip18>Se eliminarán los objetos que cumplan las condiciones. No se ejecutará ninguna otra acción sobre ellos, aunque se haya definido en otras reglas</tip18>
+    <tip20>Permite modificar las propiedades y transformar el objeto antes de trasladarlo a una capa bloqueada</tip20>
     <tip21>Añadir regla</tip21>
     <tip22>Duplicar regla</tip22>
     <tip23>Subir regla</tip23>
     <tip24>Bajar regla</tip24>
     <tip25>Eliminar regla</tip25>
-    <tip26>La prioridad se determina por separado para cada propiedad y acción. El tipo más específico tiene prioridad, por ejemplo, "Línea" sobre "Todos los objetos". Para el mismo tipo, tiene prioridad la regla con condiciones. En caso de empate, se aplica la regla situada más abajo.</tip26>
-    <tip27>Arrastre para cambiar el orden de las reglas</tip27>
-    <tip28>Ejecutar regla</tip28>
-    <tip29>Cambiar el ancho de la lista de reglas</tip29>
-    <tip30>Se seleccionan todos los objetos del espacio modelo. Los objetos del espacio papel quedan excluidos.</tip30>
-    <tip31>Los cambios en la definición de un bloque afectan a todas sus referencias. El contenido incluye las definiciones de atributo con su texto por defecto.</tip31>
-    <tip32>Los atributos siempre se comprueban. Su texto solo cambia en las referencias a bloque seleccionadas. Las demás propiedades pueden cambiar en todas las referencias del bloque.</tip32>
-    <tip33>Procese también el contenido de los bloques anidados en otros bloques.</tip33>
-    <tip34>Es posible que se omitan algunos cambios al mover un objeto a una capa bloqueada. Active "Cambiar la capa al final".</tip34>
+    <tip26>Si varias reglas usan los mismos tipos de condiciones o acciones, se aplican las siguientes prioridades:&#10;1. El tipo de objeto más específico tiene prioridad. Por ejemplo, "Línea" tiene prioridad sobre "Todos los objetos"&#10;2. Una regla con condiciones tiene prioridad sobre una regla sin condiciones&#10;3. En caso de empate, la prioridad depende del orden de las reglas en la lista</tip26>
+    <tip30>Aplicar las reglas a todos los objetos del espacio modelo que cumplan las condiciones. Se excluyen los objetos del espacio papel</tip30>
+    <tip31>Los cambios en la definición de un bloque afectan a todas sus referencias. Con esta opción activada, al cambiar el texto de un atributo de bloque también se cambia su texto por defecto</tip31>
+    <tip33>Si hay varios niveles de anidación, se procesan los bloques de todos los niveles</tip33>
+    <tip34>Es posible que se omitan algunos cambios al mover un objeto a una capa bloqueada. Active "Cambiar la capa al final"</tip34>
+    <tip35>Rellenar la lista con los valores de las propiedades del objeto seleccionado</tip35>
     <t1>Estilo de texto</t1>
     <t2>Identificador</t2>
     <t3>Nombre del bloque</t3>
@@ -233,15 +222,15 @@
     <t165>{0} (no está en el dibujo)</t165>
     <t166>Nada seleccionado</t166>
     <t167>Contraste</t167>
-    <msg1>Algunas configuraciones se crearon en una versión más reciente del complemento. Al guardarlas podrían perderse datos. Si elige "No", la ventana se cerrará sin guardar ninguna configuración. ¿Desea guardarlas de todos modos?</msg1>
-    <msg2>Se ha añadido la configuración "{0}". Actualice el complemento para editarla o aplicarla. Si la guarda en esta versión, podría perder datos.</msg2>
+    <msg1>La lista contiene configuraciones de una versión más reciente del complemento. Al guardarlas podrían perderse datos. Si elige "No", la ventana se cerrará sin guardar ninguna configuración. ¿Desea guardarlas de todos modos?</msg1>
+    <msg2>Se ha añadido la configuración "{0}". Actualice el complemento para editarla o aplicarla. Si la guarda en la versión actual, podrían perderse algunos datos</msg2>
     <msg3>Seleccione el objeto del que desea copiar los valores</msg3>
     <msg4>Valores copiados del objeto</msg4>
     <msg5>Campos omitidos: {0}</msg5>
-    <msg6>Campos omitidos: {0}. El objeto no tiene las propiedades necesarias, no se han podido leer o no se pueden aplicar sus valores.</msg6>
+    <msg6>Campos omitidos: {0}. El objeto no tiene las propiedades necesarias, no se han podido leer o no se pueden aplicar sus valores</msg6>
     <msg7>Cambios deshechos</msg7>
     <msg8>Modificados: {0}</msg8>
-    <msg9>Se han deshecho todos los cambios debido a un error al aplicar las reglas.</msg9>
+    <msg9>Se han deshecho todos los cambios debido a un error al aplicar las reglas</msg9>
     <msg10>Objetos modificados: {0}, bloques procesados: {1}</msg10>
     <msg11>Omitidos: {0}</msg11>
     <msg12>Omitidos en capas bloqueadas: {0}</msg12>
@@ -250,43 +239,43 @@
     <msg15>No se han encontrado objetos</msg15>
     <msg16>Última ejecución · {0}</msg16>
     <msg17>Una regla sin condiciones se aplica a todos los objetos del tipo especificado</msg17>
-    <msg18>Añada las propiedades que desee cambiar.</msg18>
-    <msg19>Añada un desplazamiento o una rotación.</msg19>
-    <msg20>Estos ajustes se aplican a todas las configuraciones.</msg20>
-    <msg21>Esta configuración se creó en una versión más reciente del complemento. Actualice el complemento para editarla o aplicarla.</msg21>
-    <msg22>Añada la primera regla.</msg22>
+    <msg18>Añada las propiedades que desee cambiar</msg18>
+    <msg19>Añada un desplazamiento o una rotación</msg19>
+    <msg20>Estos ajustes se aplican a todas las configuraciones</msg20>
+    <msg21>Esta configuración se creó en una versión más reciente del complemento. Actualice el complemento para editarla o aplicarla</msg21>
+    <msg22>Añada la primera regla</msg22>
     <msg23>Cree o seleccione una configuración</msg23>
     <msg24>La capa de destino está bloqueada</msg24>
-    <err1>Los atributos de varias líneas solo admiten las opciones de justificación del texto de líneas múltiples.</err1>
+    <err1>Los atributos de varias líneas solo admiten las opciones de justificación del texto de líneas múltiples</err1>
     <err2>Eje desconocido</err2>
     <err3>No se pueden aplicar reglas con errores</err3>
-    <err4>No se han guardado las configuraciones. Algunas se crearon en una versión más reciente del complemento. Al guardarlas podrían perderse datos.</err4>
-    <err5>Actualice el complemento para aplicar esta configuración.</err5>
-    <err6>Corrija los errores de las reglas antes de aplicarlas.</err6>
+    <err4>No se han guardado las configuraciones. Algunas se crearon en una versión más reciente del complemento. Al guardarlas podrían perderse datos</err4>
+    <err5>Actualice el complemento para aplicar esta configuración</err5>
+    <err6>Corrija los errores de las reglas antes de aplicarlas</err6>
     <err7>La capa "{0}" está bloqueada</err7>
-    <err8>Este tipo de objeto no está disponible.</err8>
-    <err9>Ya hay una regla sin condiciones para este tipo más arriba en la lista.</err9>
-    <err10>Esta propiedad no está disponible para el tipo de objeto seleccionado.</err10>
-    <err11>Esta regla ya incluye esta acción.</err11>
-    <err12>Esta propiedad ya está definida en esta regla.</err12>
-    <err13>El valor no es válido para esta propiedad.</err13>
+    <err8>Este tipo de objeto no está disponible</err8>
+    <err9>Ya hay una regla sin condiciones para este tipo más arriba en la lista</err9>
+    <err10>Esta propiedad no está disponible para el tipo de objeto seleccionado</err10>
+    <err11>Esta regla ya incluye esta acción</err11>
+    <err12>Esta propiedad ya está definida en esta regla</err12>
+    <err13>El valor no es válido para esta propiedad</err13>
     <err14>No se ha indicado ningún nombre</err14>
     <err15>El valor debe ser mayor que cero</err15>
-    <err16>El valor debe ser distinto de cero.</err16>
-    <err17>El valor está fuera del intervalo permitido.</err17>
+    <err16>El valor debe ser distinto de cero</err16>
+    <err17>El valor está fuera del intervalo permitido</err17>
     <err18>Operador de grupo desconocido</err18>
-    <err19>No se puede usar el operador seleccionado con esta propiedad.</err19>
-    <err20>Número de valores incorrecto.</err20>
-    <err21>Añada una condición o elimine el grupo vacío.</err21>
-    <err22>Este punto de referencia no está disponible para el tipo de objeto seleccionado.</err22>
+    <err19>No se puede usar el operador seleccionado con esta propiedad</err19>
+    <err20>Número de valores incorrecto</err20>
+    <err21>Añada una condición o elimine el grupo vacío</err21>
+    <err22>Este punto de referencia no está disponible para el tipo de objeto seleccionado</err22>
     <err23>Seleccione el eje X, Y o Z</err23>
     <err24>Nombre de capa no válido "{0}"</err24>
     <err25>El valor debe ser un número entero</err25>
-    <err26>Número máximo de acciones de este tipo por regla: {0}.</err26>
+    <err26>Número máximo de acciones de este tipo por regla: {0}</err26>
     <err27>La capa "{0}" no existe en el dibujo</err27>
     <err28>El tipo de línea "{0}" no existe en el dibujo</err28>
     <err29>El estilo de texto "{0}" no existe en el dibujo</err29>
-    <err30>No se ha encontrado el patrón de sombreado "{0}".</err30>
+    <err30>No se ha encontrado el patrón de sombreado "{0}"</err30>
     <err31>El estilo de cota "{0}" no existe en el dibujo</err31>
     <err32>El estilo de directriz múltiple "{0}" no existe en el dibujo</err32>
     <err33>El estilo de línea múltiple "{0}" no existe en el dibujo</err33>
