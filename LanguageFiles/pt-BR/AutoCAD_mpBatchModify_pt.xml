@@ -1,0 +1,296 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ModPlus>
+  <mpBatchModify
+    LocalName="Modificação de objetos em lote"
+    Description="Selecionar, modificar ou excluir objetos por tipo e propriedades, inclusive dentro de blocos">
+    <h1>Configuração de uma versão mais recente do plugin</h1>
+    <h2>{0} (cópia)</h2>
+    <h3>Resultado da aplicação das regras</h3>
+    <h4>Transformação</h4>
+    <h5>Exclusão</h5>
+    <h6>Regra {0}</h6>
+    <h7>Do objeto</h7>
+    <h8>+ condição</h8>
+    <h9>+ grupo</h9>
+    <h10>Condições</h10>
+    <h11>Deslocamento</h11>
+    <h12>Centro de rotação</h12>
+    <h13>Tipo de objeto</h13>
+    <h14>+ propriedade</h14>
+    <h15>+ deslocamento</h15>
+    <h16>+ rotação</h16>
+    <h17>Ações</h17>
+    <h18>Aplicação das regras</h18>
+    <h19>Criar camadas ausentes</h19>
+    <h20>Alterar a camada por último</h20>
+    <h21>Desfazer todas as alterações no primeiro erro</h21>
+    <h22>Regras</h22>
+    <h23>Aplicar ao modelo inteiro</h23>
+    <h24>Selecionar objetos e aplicar</h24>
+    <h25>Aplicar ao conteúdo dos blocos</h25>
+    <h26>Incluir blocos aninhados</h26>
+    <h27>Identificador do objeto</h27>
+    <h28>Seleção</h28>
+    <h29>NÃO</h29>
+    <tip1>Arraste uma condição ou um grupo entre as linhas ou para o cabeçalho de um grupo.</tip1>
+    <tip2>Escolha uma cor na paleta do AutoCAD</tip2>
+    <tip3>Sem plano de fundo</tip3>
+    <tip4>Preencha as condições do grupo com os valores do objeto selecionado.</tip4>
+    <tip5>Excluir grupo</tip5>
+    <tip6>No espaço do modelo, são usadas as coordenadas universais. Dentro de um bloco, são usadas as coordenadas do bloco que contém o objeto.</tip6>
+    <tip7>Excluir condição</tip7>
+    <tip8>Ative ou desative temporariamente a ação</tip8>
+    <tip9>Arraste para reordenar as propriedades</tip9>
+    <tip10>Excluir propriedade</tip10>
+    <tip11>Arraste para reordenar as etapas</tip11>
+    <tip12>Excluir etapa</tip12>
+    <tip13>Um ângulo positivo gira o objeto no sentido anti-horário</tip13>
+    <tip14>Ajuste a altura das seções "Condições" e "Ações".</tip14>
+    <tip15>Preencha os valores das propriedades com base no objeto selecionado.</tip15>
+    <tip16>As etapas são executadas de cima para baixo após a alteração das propriedades. A camada pode ser alterada por último, após a transformação. Os objetos aninhados usam as coordenadas do bloco.</tip16>
+    <tip17>Se forem encontrados objetos, a janela será fechada e eles permanecerão selecionados. Para objetos aninhados e atributos, a referência de bloco será selecionada.</tip17>
+    <tip18>Exclua os objetos correspondentes. As demais ações nesses objetos são ignoradas, inclusive as de outras regras. As configurações das ações são mantidas.</tip18>
+    <tip19>A camada é criada na primeira vez que você a atribui a um objeto.</tip19>
+    <tip20>Isso permite alterar as propriedades e transformar o objeto antes de movê-lo para uma camada bloqueada.</tip20>
+    <tip21>Adicionar regra</tip21>
+    <tip22>Duplicar regra</tip22>
+    <tip23>Mover regra para cima</tip23>
+    <tip24>Mover regra para baixo</tip24>
+    <tip25>Excluir regra</tip25>
+    <tip26>A prioridade é definida para cada propriedade e ação. O tipo mais específico tem prioridade, por exemplo, "Linha" sobre "Todos os objetos". Para o mesmo tipo, a regra com condições tem prioridade. Em caso de empate, aplica-se a regra mais abaixo na lista.</tip26>
+    <tip27>Arraste para reordenar as regras</tip27>
+    <tip28>Executar regra</tip28>
+    <tip29>Alterar a largura da lista de regras</tip29>
+    <tip30>Todos os objetos do espaço do modelo são selecionados para processamento. Os objetos do espaço do papel são excluídos.</tip30>
+    <tip31>As alterações na definição de um bloco afetam todas as suas referências. O conteúdo inclui as definições de atributos com o texto padrão.</tip31>
+    <tip32>Os atributos são sempre verificados. O texto deles só muda nas referências de bloco selecionadas. As demais propriedades podem mudar em todas as referências do bloco.</tip32>
+    <tip33>Processe também o conteúdo dos blocos aninhados em outros blocos.</tip33>
+    <tip34>Algumas alterações podem ser ignoradas após mover um objeto para uma camada bloqueada. Ative "Alterar a camada por último".</tip34>
+    <t1>Estilo de texto</t1>
+    <t2>Identificador</t2>
+    <t3>Nome do bloco</t3>
+    <t4>Fator de largura</t4>
+    <t5>Ângulo de inclinação</t5>
+    <t6>Multilinha</t6>
+    <t7>Invisível</t7>
+    <t8>Bloquear posição</t8>
+    <t9>Referência de bloco</t9>
+    <t10>Bloco dinâmico</t10>
+    <t11>Referência externa</t11>
+    <t12>Escala X</t12>
+    <t13>Escala Y</t13>
+    <t14>Escala Z</t14>
+    <t15>Ponto de inserção</t15>
+    <t16>Ângulo inicial</t16>
+    <t17>Ângulo final</t17>
+    <t18>Ângulo total</t18>
+    <t19>Comprimento do arco</t19>
+    <t20>Centro</t20>
+    <t21>Circunferência</t21>
+    <t22>Ângulo de direção no plano XY</t22>
+    <t23>Ponto base</t23>
+    <t24>Ponto base do bloco</t24>
+    <t25>Curva</t25>
+    <t26>Fechada</t26>
+    <t27>Ponto inicial</t27>
+    <t28>Ponto final</t28>
+    <t29>Ponto médio</t29>
+    <t30>Meio</t30>
+    <t31>Relação entre raios</t31>
+    <t32>Raio maior</t32>
+    <t33>Raio menor</t33>
+    <t34>Linha</t34>
+    <t35>Número de vértices</t35>
+    <t36>Largura global</t36>
+    <t37>Elevação</t37>
+    <t38>Contém segmentos de arco</t38>
+    <t39>Com largura definida</t39>
+    <t40>Geração do tipo de linha</t40>
+    <t41>Semirreta</t41>
+    <t42>Grau</t42>
+    <t43>Linha de construção</t43>
+    <t44>Posição do ponto</t44>
+    <t45>Cota angular</t45>
+    <t46>Medida</t46>
+    <t47>Cota</t47>
+    <t48>Estilo de cota</t48>
+    <t49>Tipo de cota</t49>
+    <t50>Linear</t50>
+    <t51>Alinhada</t51>
+    <t52>Raio com desvio</t52>
+    <t53>Ordenada</t53>
+    <t54>Angular entre duas linhas</t54>
+    <t55>Angular por três pontos</t55>
+    <t56>Substituição de texto</t56>
+    <t57>Altura do texto</t57>
+    <t58>Rotação do texto</t58>
+    <t59>Cor do texto</t59>
+    <t60>Escala geral</t60>
+    <t61>Tamanho da seta</t61>
+    <t62>Precisão</t62>
+    <t63>Arredondamento</t63>
+    <t64>Escala de medição</t64>
+    <t65>Deslocamento da linha de extensão</t65>
+    <t66>Extensão além da linha de cota</t66>
+    <t67>Cor da linha de cota</t67>
+    <t68>Cor da linha de extensão</t68>
+    <t69>Espessura da linha de cota</t69>
+    <t70>Espessura da linha de extensão</t70>
+    <t71>Cota alinhada</t71>
+    <t72>Cota linear (inclusive rotacionada)</t72>
+    <t73>Cota de ordenada</t73>
+    <t74>Cota linear</t74>
+    <t75>Todos os objetos</t75>
+    <t76>Normal</t76>
+    <t77>Tipo de linha</t77>
+    <t78>Escala do tipo de linha</t78>
+    <t79>Espessura de linha</t79>
+    <t80>Camada bloqueada</t80>
+    <t81>Camada plotável</t81>
+    <t82>Contém campos</t82>
+    <t83>Anotativo</t83>
+    <t84>Nenhum</t84>
+    <t85>Centro da caixa delimitadora</t85>
+    <t86>Objeto plano</t86>
+    <t87>Ponto mínimo da caixa delimitadora</t87>
+    <t88>Ponto máximo da caixa delimitadora</t88>
+    <t89>Tamanho da caixa delimitadora</t89>
+    <t90>Face 3D</t90>
+    <t91>Escala ou espaçamento do padrão</t91>
+    <t92>Ângulo do padrão</t92>
+    <t93>Duplo</t93>
+    <t94>Nome do padrão</t94>
+    <t95>Número de contornos</t95>
+    <t96>Associativa</t96>
+    <t97>Estilo de detecção de ilhas</t97>
+    <t98>Normal</t98>
+    <t99>Externo</t99>
+    <t100>Ignorar</t100>
+    <t101>Padrão ou gradiente</t101>
+    <t102>Padrão</t102>
+    <t103>Gradiente</t103>
+    <t104>Linha de chamada</t104>
+    <t105>Ponta de seta</t105>
+    <t106>Linha de chamada múltipla</t106>
+    <t107>Estilo de linha de chamada múltipla</t107>
+    <t108>Tipo de conteúdo</t108>
+    <t109>Texto multilinha</t109>
+    <t110>Quadro de texto</t110>
+    <t111>Conteúdo</t111>
+    <t112>Texto sem formatação</t112>
+    <t113>Cor da linha de chamada</t113>
+    <t114>Espessura da linha de chamada</t114>
+    <t115>Patamar</t115>
+    <t116>Patamar horizontal</t116>
+    <t117>Comprimento do patamar</t117>
+    <t118>Folga do patamar</t118>
+    <t119>Superior esquerdo</t119>
+    <t120>Superior central</t120>
+    <t121>Superior direito</t121>
+    <t122>Meio esquerdo</t122>
+    <t123>Meio central</t123>
+    <t124>Meio direito</t124>
+    <t125>Inferior esquerdo</t125>
+    <t126>Inferior central</t126>
+    <t127>Inferior direito</t127>
+    <t128>Largura real</t128>
+    <t129>Altura real</t129>
+    <t130>Fator de espaçamento entre linhas</t130>
+    <t131>Máscara de plano de fundo</t131>
+    <t132>Usar cor de plano de fundo do desenho</t132>
+    <t133>Fator de deslocamento da borda</t133>
+    <t134>Justificação</t134>
+    <t135>Multilinha</t135>
+    <t136>Estilo de multilinha</t136>
+    <t137>Primeiro vértice</t137>
+    <t138>Último vértice</t138>
+    <t139>Imagem raster</t139>
+    <t140>Esmaecimento</t140>
+    <t141>Sólido 3D</t141>
+    <t142>Área da superfície</t142>
+    <t143>Sólido 2D</t143>
+    <t144>Estilo de tabela</t144>
+    <t145>Linha de base à esquerda</t145>
+    <t146>Linha de base ao centro</t146>
+    <t147>Linha de base à direita</t147>
+    <t148>Alinhado</t148>
+    <t149>Alinhado, superior</t149>
+    <t150>Alinhado, meio</t150>
+    <t151>Alinhado, inferior</t151>
+    <t152>Ajustado</t152>
+    <t153>Ajustado, superior</t153>
+    <t154>Ajustado, meio</t154>
+    <t155>Ajustado, inferior</t155>
+    <t156>Espelhado em X</t156>
+    <t157>Espelhado em Y</t157>
+    <t158>Viewport</t158>
+    <t159>Exibição bloqueada</t159>
+    <t160>Cobertura</t160>
+    <t161>por máscara</t161>
+    <t162>PorCamada</t162>
+    <t163>PorBloco</t163>
+    <t164>{0} (fora da lista)</t164>
+    <t165>{0} (fora do desenho)</t165>
+    <t166>Nada selecionado</t166>
+    <t167>Contraste</t167>
+    <msg1>Algumas configurações foram criadas em uma versão mais recente do plugin. Ao salvar, alguns dados podem ser perdidos. Se você escolher "Não", a janela será fechada sem salvar nenhuma configuração. Salvar mesmo assim?</msg1>
+    <msg2>A configuração "{0}" foi adicionada. Atualize o plugin para editá-la ou aplicá-la. Se você a salvar nesta versão, poderá perder dados.</msg2>
+    <msg3>Selecione o objeto do qual deseja copiar os valores</msg3>
+    <msg4>Valores copiados do objeto</msg4>
+    <msg5>Campos ignorados: {0}</msg5>
+    <msg6>Campos ignorados: {0}. O objeto não tem as propriedades necessárias, não foi possível lê-las ou os valores não podem ser aplicados.</msg6>
+    <msg7>Alterações desfeitas</msg7>
+    <msg8>Modificados: {0}</msg8>
+    <msg9>Todas as alterações foram desfeitas devido a um erro ao aplicar as regras.</msg9>
+    <msg10>Objetos modificados: {0}, blocos processados: {1}</msg10>
+    <msg11>Ignorados: {0}</msg11>
+    <msg12>Ignorados em camadas bloqueadas: {0}</msg12>
+    <msg13>Erros: {0}</msg13>
+    <msg14>Selecionados: {0}</msg14>
+    <msg15>Nenhum objeto encontrado</msg15>
+    <msg16>Última execução · {0}</msg16>
+    <msg17>Uma regra sem condições se aplica a todos os objetos do tipo especificado</msg17>
+    <msg18>Adicione as propriedades que deseja alterar.</msg18>
+    <msg19>Adicione um deslocamento ou uma rotação.</msg19>
+    <msg20>Estes ajustes se aplicam a todas as configurações.</msg20>
+    <msg21>Esta configuração foi criada em uma versão mais recente do plugin. Atualize o plugin para editá-la ou aplicá-la.</msg21>
+    <msg22>Adicione a primeira regra.</msg22>
+    <msg23>Crie ou selecione uma configuração</msg23>
+    <msg24>A camada de destino está bloqueada</msg24>
+    <err1>Os atributos multilinha aceitam apenas as opções de justificação do texto multilinha.</err1>
+    <err2>Eixo desconhecido</err2>
+    <err3>Não é possível aplicar regras com erros</err3>
+    <err4>As configurações não foram salvas. Algumas foram criadas em uma versão mais recente do plugin. Salvá-las poderia causar perda de dados.</err4>
+    <err5>Atualize o plugin para aplicar esta configuração.</err5>
+    <err6>Corrija os erros nas regras antes de aplicá-las.</err6>
+    <err7>A camada "{0}" está bloqueada</err7>
+    <err8>Este tipo de objeto não está disponível.</err8>
+    <err9>Já existe uma regra sem condições para este tipo acima na lista.</err9>
+    <err10>Esta propriedade não está disponível para o tipo de objeto selecionado.</err10>
+    <err11>Esta regra já contém esta ação.</err11>
+    <err12>Esta propriedade já está definida nesta regra.</err12>
+    <err13>O valor não é válido para esta propriedade.</err13>
+    <err14>Nome não especificado</err14>
+    <err15>O valor deve ser maior que zero</err15>
+    <err16>O valor deve ser diferente de zero.</err16>
+    <err17>O valor está fora do intervalo permitido.</err17>
+    <err18>Operador de grupo desconhecido</err18>
+    <err19>O operador selecionado não pode ser usado com esta propriedade.</err19>
+    <err20>Número de valores incorreto.</err20>
+    <err21>Adicione uma condição ou exclua o grupo vazio.</err21>
+    <err22>Este ponto de referência não está disponível para o tipo de objeto selecionado.</err22>
+    <err23>Selecione o eixo X, Y ou Z</err23>
+    <err24>Nome de camada inválido "{0}"</err24>
+    <err25>O valor deve ser um número inteiro</err25>
+    <err26>Número máximo de ações deste tipo por regra: {0}.</err26>
+    <err27>A camada "{0}" não existe no desenho</err27>
+    <err28>O tipo de linha "{0}" não existe no desenho</err28>
+    <err29>O estilo de texto "{0}" não existe no desenho</err29>
+    <err30>O padrão de hachura "{0}" não foi encontrado.</err30>
+    <err31>O estilo de cota "{0}" não existe no desenho</err31>
+    <err32>O estilo de linha de chamada múltipla "{0}" não existe no desenho</err32>
+    <err33>O estilo de multilinha "{0}" não existe no desenho</err33>
+    <err34>O estilo de tabela "{0}" não existe no desenho</err34>
+    <err35>"{0}" não existe no desenho</err35>
+  </mpBatchModify>
+</ModPlus>
