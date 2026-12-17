@@ -1,0 +1,276 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ModPlus>
+  <mpBatchModify
+    LocalName="Batch object modification"
+    Description="Select, modify or delete objects by type and properties, including objects in blocks">
+    <h1>Configuration from a newer version of the plugin</h1>
+    <h3>Rule application results</h3>
+    <h4>Transformation</h4>
+    <h5>Deletion</h5>
+    <h6>Rule {0}</h6>
+    <h7>From object</h7>
+    <h8>+ condition</h8>
+    <h9>+ group</h9>
+    <h10>Conditions</h10>
+    <h11>Move</h11>
+    <h12>Center of rotation</h12>
+    <h13>Object type</h13>
+    <h14>+ property</h14>
+    <h15>+ move</h15>
+    <h16>+ rotation</h16>
+    <h17>Actions</h17>
+    <h18>Applying rules</h18>
+    <h19>Create missing layers</h19>
+    <h21>Undo all changes if an error occurs</h21>
+    <h22>Rules</h22>
+    <h23>Apply to entire model</h23>
+    <h24>Select objects and apply</h24>
+    <h25>Apply to block contents</h25>
+    <h26>Modify the contents of nested blocks</h26>
+    <h27>Object code (Handle)</h27>
+    <h28>Selection</h28>
+    <h30>Modify objects on locked layers</h30>
+    <tip3>Set the property to "No background"</tip3>
+    <tip4>Fill in the conditions in this group with property values from the selected object</tip4>
+    <tip5>Delete group</tip5>
+    <tip6>Model space uses world coordinates. Objects inside a block use the coordinates of the containing block</tip6>
+    <tip7>Remove condition</tip7>
+    <tip10>Remove property</tip10>
+    <tip12>Remove step</tip12>
+    <tip13>You can enter a positive or negative angle. Positive angles rotate the object counterclockwise</tip13>
+    <tip15>Change the specified properties of all objects that meet the conditions</tip15>
+    <tip16>Move and rotate objects that meet the conditions. This action runs after property changes</tip16>
+    <tip17>If any objects meet the conditions, the window closes and those objects are selected. For nested objects and block attributes, the block reference is selected</tip17>
+    <tip18>Objects that meet the conditions are deleted. All other actions on these objects are skipped, including actions from other rules</tip18>
+    <tip21>Add rule</tip21>
+    <tip22>Duplicate rule</tip22>
+    <tip25>Delete rule</tip25>
+    <tip26>When several rules use the same types of conditions or actions, the following priorities apply:&#10;1. A more specific object type takes precedence. For example, "Line" takes precedence over "All objects"&#10;2. A rule with conditions takes precedence over one without conditions&#10;3. The order of the rules in the list breaks any remaining ties</tip26>
+    <tip30>Apply the rules to all objects in model space that meet the conditions. Objects in paper space are excluded</tip30>
+    <tip31>Changes to a block definition affect all its references. With this option enabled, changing the text of a block attribute also changes its default text</tip31>
+    <tip33>If blocks are nested several levels deep, blocks at every level are processed</tip33>
+    <tip35>Fill in the listed property values from the selected object</tip35>
+    <t1>Text style</t1>
+    <t3>Block name</t3>
+    <t4>Width factor</t4>
+    <t5>Oblique angle</t5>
+    <t6>Multiple lines</t6>
+    <t7>Invisible</t7>
+    <t8>Lock position</t8>
+    <t9>Block reference</t9>
+    <t10>Dynamic block</t10>
+    <t11>External reference</t11>
+    <t12>Scale X</t12>
+    <t13>Scale Y</t13>
+    <t14>Scale Z</t14>
+    <t15>Insertion point</t15>
+    <t16>Start angle</t16>
+    <t17>End angle</t17>
+    <t18>Total angle</t18>
+    <t19>Arc length</t19>
+    <t21>Circumference</t21>
+    <t22>Direction angle in the XY plane</t22>
+    <t23>Base point</t23>
+    <t24>Block base point</t24>
+    <t25>Curve</t25>
+    <t26>Closed</t26>
+    <t27>Start point</t27>
+    <t28>End point</t28>
+    <t29>Midpoint</t29>
+    <t30>Middle</t30>
+    <t31>Radius ratio</t31>
+    <t32>Major radius</t32>
+    <t33>Minor radius</t33>
+    <t34>Line</t34>
+    <t35>Number of vertices</t35>
+    <t36>Global width</t36>
+    <t37>Elevation</t37>
+    <t38>Has arc segments</t38>
+    <t39>Has width</t39>
+    <t40>Linetype generation</t40>
+    <t41>Ray</t41>
+    <t42>Degree</t42>
+    <t43>Xline</t43>
+    <t44>Point position</t44>
+    <t45>Angular dimension</t45>
+    <t46>Measurement</t46>
+    <t47>Dimension</t47>
+    <t48>Dimension style</t48>
+    <t49>Dimension type</t49>
+    <t50>Linear</t50>
+    <t51>Aligned</t51>
+    <t52>Jogged radius</t52>
+    <t53>Ordinate</t53>
+    <t54>Angular by two lines</t54>
+    <t55>Angular by three points</t55>
+    <t56>Text override</t56>
+    <t57>Text height</t57>
+    <t58>Text rotation</t58>
+    <t59>Text color</t59>
+    <t60>Overall scale</t60>
+    <t61>Arrow size</t61>
+    <t62>Precision</t62>
+    <t63>Round off</t63>
+    <t64>Measurement scale</t64>
+    <t65>Extension line offset</t65>
+    <t66>Extension line extension</t66>
+    <t67>Dimension line color</t67>
+    <t68>Extension line color</t68>
+    <t69>Dimension line lineweight</t69>
+    <t70>Extension line lineweight</t70>
+    <t71>Aligned dimension</t71>
+    <t72>Linear dimension (including rotated)</t72>
+    <t73>Ordinate dimension</t73>
+    <t74>Linear dimension</t74>
+    <t75>All objects</t75>
+    <t76>Normal</t76>
+    <t77>Linetype</t77>
+    <t78>Linetype scale</t78>
+    <t79>Lineweight</t79>
+    <t80>Layer is locked</t80>
+    <t81>Layer is plottable</t81>
+    <t82>Contains fields</t82>
+    <t83>Annotative</t83>
+    <t85>Center of extents</t85>
+    <t86>Planar object</t86>
+    <t87>Minimum point of extents</t87>
+    <t88>Maximum point of extents</t88>
+    <t89>Extents size</t89>
+    <t90>3D face</t90>
+    <t91>Pattern scale or spacing</t91>
+    <t92>Pattern angle</t92>
+    <t93>Double</t93>
+    <t94>Pattern name</t94>
+    <t95>Number of loops</t95>
+    <t96>Associative</t96>
+    <t97>Island display style</t97>
+    <t98>Normal</t98>
+    <t99>Outer</t99>
+    <t100>Ignore</t100>
+    <t101>Pattern or gradient</t101>
+    <t102>Pattern</t102>
+    <t103>Gradient</t103>
+    <t104>Leader</t104>
+    <t105>Arrowhead</t105>
+    <t106>Multileader</t106>
+    <t107>Multileader style</t107>
+    <t108>Content type</t108>
+    <t109>MText</t109>
+    <t110>Text frame</t110>
+    <t111>Content</t111>
+    <t112>Unformatted text</t112>
+    <t113>Leader color</t113>
+    <t114>Leader lineweight</t114>
+    <t115>Landing</t115>
+    <t116>Horizontal landing</t116>
+    <t117>Landing length</t117>
+    <t118>Landing gap</t118>
+    <t119>Top left</t119>
+    <t120>Top center</t120>
+    <t121>Top right</t121>
+    <t122>Middle left</t122>
+    <t123>Middle center</t123>
+    <t124>Middle right</t124>
+    <t125>Bottom left</t125>
+    <t126>Bottom center</t126>
+    <t127>Bottom right</t127>
+    <t128>Actual width</t128>
+    <t129>Actual height</t129>
+    <t130>Line spacing factor</t130>
+    <t131>Background mask</t131>
+    <t132>Use drawing background color</t132>
+    <t133>Border offset factor</t133>
+    <t134>Justification</t134>
+    <t135>Multiline</t135>
+    <t136>Multiline style</t136>
+    <t137>First vertex</t137>
+    <t138>Last vertex</t138>
+    <t139>Raster image</t139>
+    <t140>Fade</t140>
+    <t141>3D solid</t141>
+    <t142>Surface area</t142>
+    <t143>2D solid</t143>
+    <t144>Table style</t144>
+    <t145>Baseline left</t145>
+    <t146>Baseline center</t146>
+    <t147>Baseline right</t147>
+    <t148>Aligned</t148>
+    <t149>Aligned, top</t149>
+    <t150>Aligned, middle</t150>
+    <t151>Aligned, bottom</t151>
+    <t152>Fit</t152>
+    <t153>Fit, top</t153>
+    <t154>Fit, middle</t154>
+    <t155>Fit, bottom</t155>
+    <t156>Mirrored in X</t156>
+    <t157>Mirrored in Y</t157>
+    <t158>Viewport</t158>
+    <t159>Display locked</t159>
+    <t160>Wipeout</t160>
+    <t161>matches mask</t161>
+    <t162>ByLayer</t162>
+    <t163>ByBlock</t163>
+    <t164>{0} (not in the list)</t164>
+    <t165>{0} (not in the drawing)</t165>
+    <t166>None selected</t166>
+    <t167>Contrast</t167>
+    <msg1>The list includes configurations created in a newer version of the plugin. Saving may cause data loss. If you select "No", the window will close without saving any configurations. Save anyway?</msg1>
+    <msg2>Configuration "{0}" has been added. Update the plugin to edit or apply it. Some data may be lost if you save it in the current version</msg2>
+    <msg3>Select the object to copy values from</msg3>
+    <msg4>Values copied from the object</msg4>
+    <msg5>Fields skipped: {0}</msg5>
+    <msg6>Fields skipped: {0}. The object lacks the required properties, the properties could not be read, or their values cannot be applied</msg6>
+    <msg7>Changes rolled back</msg7>
+    <msg8>Modified: {0}</msg8>
+    <msg9>All changes were rolled back because an error occurred while applying the rules</msg9>
+    <msg10>Objects modified: {0}, blocks processed: {1}</msg10>
+    <msg11>Skipped: {0}</msg11>
+    <msg12>Skipped on locked layers: {0}</msg12>
+    <msg13>Errors: {0}</msg13>
+    <msg14>Selected: {0}</msg14>
+    <msg15>No objects found</msg15>
+    <msg16>Last run · {0}</msg16>
+    <msg17>A rule without conditions applies to all objects of the specified type</msg17>
+    <msg18>Add the properties you want to change</msg18>
+    <msg19>Add a move or rotation</msg19>
+    <msg20>These settings apply to all configurations</msg20>
+    <msg21>This configuration was created in a newer version of the plugin. Update the plugin to edit or apply it</msg21>
+    <msg22>Add your first rule</msg22>
+    <msg23>Create or select a configuration</msg23>
+    <err1>Multiline attributes support only multiline text justification options</err1>
+    <err2>Unknown axis</err2>
+    <err3>Rules with errors cannot be applied</err3>
+    <err4>The configurations were not saved. Some were created in a newer version of the plugin. Saving them could cause data loss</err4>
+    <err5>Update the plugin to apply this configuration</err5>
+    <err6>Correct the errors in the rules before applying them</err6>
+    <err7>Layer "{0}" is locked</err7>
+    <err8>This object type is unavailable</err8>
+    <err9>A rule without conditions for this type already exists higher in the list</err9>
+    <err10>This property is unavailable for the selected object type</err10>
+    <err11>This action is already in this rule</err11>
+    <err12>This property is already set in this rule</err12>
+    <err13>The value is not valid for this property</err13>
+    <err14>No name specified</err14>
+    <err15>The value must be greater than zero</err15>
+    <err16>The value must be nonzero</err16>
+    <err17>The value is outside the allowed range</err17>
+    <err18>Unknown group operator</err18>
+    <err19>The selected operator cannot be used with this property</err19>
+    <err20>Incorrect number of values</err20>
+    <err21>Add a condition or remove the empty group</err21>
+    <err22>This reference point is unavailable for the selected object type</err22>
+    <err23>Select the X, Y or Z axis</err23>
+    <err24>Invalid layer name "{0}"</err24>
+    <err25>The value must be an integer</err25>
+    <err26>Maximum number of actions of this kind per rule: {0}</err26>
+    <err27>Layer "{0}" does not exist in the drawing</err27>
+    <err28>Linetype "{0}" does not exist in the drawing</err28>
+    <err29>Text style "{0}" does not exist in the drawing</err29>
+    <err30>Hatch pattern "{0}" was not found</err30>
+    <err31>Dimension style "{0}" does not exist in the drawing</err31>
+    <err32>Multileader style "{0}" does not exist in the drawing</err32>
+    <err33>Multiline style "{0}" does not exist in the drawing</err33>
+    <err34>Table style "{0}" does not exist in the drawing</err34>
+    <err35>"{0}" does not exist in the drawing</err35>
+  </mpBatchModify>
+</ModPlus>
