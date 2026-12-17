@@ -1,0 +1,276 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ModPlus>
+  <mpBatchModify
+    LocalName="Modificación de objetos por lotes"
+    Description="Seleccionar, modificar o eliminar objetos por tipo y propiedades, incluidos los objetos de bloques">
+    <h1>Configuración de una versión más reciente del complemento</h1>
+    <h3>Resultado de la aplicación de reglas</h3>
+    <h4>Transformación</h4>
+    <h5>Eliminación</h5>
+    <h6>Regla {0}</h6>
+    <h7>Desde objeto</h7>
+    <h8>+ condición</h8>
+    <h9>+ grupo</h9>
+    <h10>Condiciones</h10>
+    <h11>Desplazamiento</h11>
+    <h12>Centro de rotación</h12>
+    <h13>Tipo de objeto</h13>
+    <h14>+ propiedad</h14>
+    <h15>+ desplazamiento</h15>
+    <h16>+ rotación</h16>
+    <h17>Acciones</h17>
+    <h18>Aplicación de reglas</h18>
+    <h19>Crear capas que falten</h19>
+    <h21>Deshacer todos los cambios si se produce un error</h21>
+    <h22>Reglas</h22>
+    <h23>Aplicar a todo el modelo</h23>
+    <h24>Seleccionar objetos y aplicar</h24>
+    <h25>Aplicar al contenido de los bloques</h25>
+    <h26>Modificar el contenido de los bloques anidados</h26>
+    <h27>Código del objeto (Handle)</h27>
+    <h28>Selección</h28>
+    <h30>Modificar objetos en capas bloqueadas</h30>
+    <tip3>Establecer la propiedad en "Sin fondo"</tip3>
+    <tip4>Rellenar las condiciones del grupo con los valores de las propiedades del objeto seleccionado</tip4>
+    <tip5>Eliminar grupo</tip5>
+    <tip6>En el espacio modelo se usan las coordenadas universales. Dentro de un bloque se usan las coordenadas del bloque contenedor</tip6>
+    <tip7>Eliminar condición</tip7>
+    <tip10>Eliminar propiedad</tip10>
+    <tip12>Eliminar paso</tip12>
+    <tip13>Se pueden introducir ángulos positivos y negativos. Los ángulos positivos giran el objeto en sentido antihorario</tip13>
+    <tip15>Modificar las propiedades indicadas de todos los objetos que cumplan las condiciones</tip15>
+    <tip16>Desplazar y girar los objetos que cumplan las condiciones. Esta acción se ejecuta después de modificar las propiedades</tip16>
+    <tip17>Si se encuentran objetos que cumplan las condiciones, se cerrará la ventana y se seleccionarán esos objetos. En el caso de los objetos anidados y los atributos de bloque, se seleccionará la referencia a bloque</tip17>
+    <tip18>Se eliminarán los objetos que cumplan las condiciones. No se ejecutará ninguna otra acción sobre ellos, aunque se haya definido en otras reglas</tip18>
+    <tip21>Añadir regla</tip21>
+    <tip22>Duplicar regla</tip22>
+    <tip25>Eliminar regla</tip25>
+    <tip26>Si varias reglas usan los mismos tipos de condiciones o acciones, se aplican las siguientes prioridades:&#10;1. El tipo de objeto más específico tiene prioridad. Por ejemplo, "Línea" tiene prioridad sobre "Todos los objetos"&#10;2. Una regla con condiciones tiene prioridad sobre una regla sin condiciones&#10;3. En caso de empate, la prioridad depende del orden de las reglas en la lista</tip26>
+    <tip30>Aplicar las reglas a todos los objetos del espacio modelo que cumplan las condiciones. Se excluyen los objetos del espacio papel</tip30>
+    <tip31>Los cambios en la definición de un bloque afectan a todas sus referencias. Con esta opción activada, al cambiar el texto de un atributo de bloque también se cambia su texto por defecto</tip31>
+    <tip33>Si hay varios niveles de anidación, se procesan los bloques de todos los niveles</tip33>
+    <tip35>Rellenar la lista con los valores de las propiedades del objeto seleccionado</tip35>
+    <t1>Estilo de texto</t1>
+    <t3>Nombre del bloque</t3>
+    <t4>Factor de anchura</t4>
+    <t5>Ángulo de oblicuidad</t5>
+    <t6>Varias líneas</t6>
+    <t7>Invisible</t7>
+    <t8>Bloquear posición</t8>
+    <t9>Referencia a bloque</t9>
+    <t10>Bloque dinámico</t10>
+    <t11>Referencia externa</t11>
+    <t12>Escala X</t12>
+    <t13>Escala Y</t13>
+    <t14>Escala Z</t14>
+    <t15>Punto de inserción</t15>
+    <t16>Ángulo inicial</t16>
+    <t17>Ángulo final</t17>
+    <t18>Ángulo total</t18>
+    <t19>Longitud de arco</t19>
+    <t21>Circunferencia</t21>
+    <t22>Ángulo de dirección en el plano XY</t22>
+    <t23>Punto base</t23>
+    <t24>Punto base del bloque</t24>
+    <t25>Curva</t25>
+    <t26>Cerrada</t26>
+    <t27>Punto inicial</t27>
+    <t28>Punto final</t28>
+    <t29>Punto medio</t29>
+    <t30>Medio</t30>
+    <t31>Relación de radios</t31>
+    <t32>Radio mayor</t32>
+    <t33>Radio menor</t33>
+    <t34>Línea</t34>
+    <t35>Número de vértices</t35>
+    <t36>Anchura global</t36>
+    <t37>Elevación</t37>
+    <t38>Contiene segmentos de arco</t38>
+    <t39>Tiene anchura</t39>
+    <t40>Generación de tipo de línea</t40>
+    <t41>Rayo</t41>
+    <t42>Grado</t42>
+    <t43>Línea auxiliar</t43>
+    <t44>Posición del punto</t44>
+    <t45>Cota angular</t45>
+    <t46>Medida</t46>
+    <t47>Cota</t47>
+    <t48>Estilo de cota</t48>
+    <t49>Tipo de cota</t49>
+    <t50>Lineal</t50>
+    <t51>Alineada</t51>
+    <t52>Radio con recodo</t52>
+    <t53>Coordenada</t53>
+    <t54>Angular entre dos líneas</t54>
+    <t55>Angular por tres puntos</t55>
+    <t56>Modificación de texto</t56>
+    <t57>Altura del texto</t57>
+    <t58>Rotación de texto</t58>
+    <t59>Color de texto</t59>
+    <t60>Escala general</t60>
+    <t61>Tamaño de la flecha</t61>
+    <t62>Precisión</t62>
+    <t63>Redondeo</t63>
+    <t64>Escala de medida</t64>
+    <t65>Desfase de línea de referencia</t65>
+    <t66>Prolongación de línea de referencia</t66>
+    <t67>Color de línea de cota</t67>
+    <t68>Color de línea de referencia</t68>
+    <t69>Grosor de línea de cota</t69>
+    <t70>Grosor de línea de referencia</t70>
+    <t71>Cota alineada</t71>
+    <t72>Cota lineal (incluida la girada)</t72>
+    <t73>Cota de coordenadas</t73>
+    <t74>Cota lineal</t74>
+    <t75>Todos los objetos</t75>
+    <t76>Normal</t76>
+    <t77>Tipo de línea</t77>
+    <t78>Escala de tipo de línea</t78>
+    <t79>Grosor de línea</t79>
+    <t80>Capa bloqueada</t80>
+    <t81>Capa trazable</t81>
+    <t82>Contiene campos</t82>
+    <t83>Anotativo</t83>
+    <t85>Centro de la extensión</t85>
+    <t86>Objeto plano</t86>
+    <t87>Punto mínimo de la extensión</t87>
+    <t88>Punto máximo de la extensión</t88>
+    <t89>Tamaño de la extensión</t89>
+    <t90>Cara 3D</t90>
+    <t91>Escala o intervalo del patrón</t91>
+    <t92>Ángulo del patrón</t92>
+    <t93>Doble</t93>
+    <t94>Nombre del patrón</t94>
+    <t95>Número de contornos</t95>
+    <t96>Asociativo</t96>
+    <t97>Estilo de detección de islas</t97>
+    <t98>Normal</t98>
+    <t99>Exterior</t99>
+    <t100>Ignorar</t100>
+    <t101>Patrón o degradado</t101>
+    <t102>Patrón</t102>
+    <t103>Degradado</t103>
+    <t104>Directriz</t104>
+    <t105>Extremo de cota</t105>
+    <t106>Directriz múltiple</t106>
+    <t107>Estilo de directriz múltiple</t107>
+    <t108>Tipo de contenido</t108>
+    <t109>Texto de líneas múltiples</t109>
+    <t110>Marco de texto</t110>
+    <t111>Contenido</t111>
+    <t112>Texto sin formato</t112>
+    <t113>Color de directriz</t113>
+    <t114>Grosor de directriz</t114>
+    <t115>Segmento de conexión</t115>
+    <t116>Segmento de conexión horizontal</t116>
+    <t117>Longitud del segmento de conexión</t117>
+    <t118>Separación del segmento de conexión</t118>
+    <t119>Superior izquierda</t119>
+    <t120>Superior centro</t120>
+    <t121>Superior derecha</t121>
+    <t122>Medio izquierda</t122>
+    <t123>Medio centro</t123>
+    <t124>Medio derecha</t124>
+    <t125>Inferior izquierda</t125>
+    <t126>Inferior centro</t126>
+    <t127>Inferior derecha</t127>
+    <t128>Anchura real</t128>
+    <t129>Altura real</t129>
+    <t130>Factor de interlineado</t130>
+    <t131>Máscara de fondo</t131>
+    <t132>Usar color de fondo del dibujo</t132>
+    <t133>Factor de desfase de borde</t133>
+    <t134>Justificación</t134>
+    <t135>Línea múltiple</t135>
+    <t136>Estilo de línea múltiple</t136>
+    <t137>Primer vértice</t137>
+    <t138>Último vértice</t138>
+    <t139>Imagen ráster</t139>
+    <t140>Difuminado</t140>
+    <t141>Sólido 3D</t141>
+    <t142>Área de superficie</t142>
+    <t143>Sólido 2D</t143>
+    <t144>Estilo de tabla</t144>
+    <t145>Línea base izquierda</t145>
+    <t146>Línea base centro</t146>
+    <t147>Línea base derecha</t147>
+    <t148>Alineado</t148>
+    <t149>Alineado, arriba</t149>
+    <t150>Alineado, medio</t150>
+    <t151>Alineado, abajo</t151>
+    <t152>Ajustar</t152>
+    <t153>Ajustar, arriba</t153>
+    <t154>Ajustar, medio</t154>
+    <t155>Ajustar, abajo</t155>
+    <t156>Simetría en X</t156>
+    <t157>Simetría en Y</t157>
+    <t158>Ventana gráfica</t158>
+    <t159>Vista bloqueada</t159>
+    <t160>Cobertura</t160>
+    <t161>coincide con máscara</t161>
+    <t162>PorCapa</t162>
+    <t163>PorBloque</t163>
+    <t164>{0} (no está en la lista)</t164>
+    <t165>{0} (no está en el dibujo)</t165>
+    <t166>Nada seleccionado</t166>
+    <t167>Contraste</t167>
+    <msg1>La lista contiene configuraciones de una versión más reciente del complemento. Al guardarlas podrían perderse datos. Si elige "No", la ventana se cerrará sin guardar ninguna configuración. ¿Desea guardarlas de todos modos?</msg1>
+    <msg2>Se ha añadido la configuración "{0}". Actualice el complemento para editarla o aplicarla. Si la guarda en la versión actual, podrían perderse algunos datos</msg2>
+    <msg3>Seleccione el objeto del que desea copiar los valores</msg3>
+    <msg4>Valores copiados del objeto</msg4>
+    <msg5>Campos omitidos: {0}</msg5>
+    <msg6>Campos omitidos: {0}. El objeto no tiene las propiedades necesarias, no se han podido leer o no se pueden aplicar sus valores</msg6>
+    <msg7>Cambios deshechos</msg7>
+    <msg8>Modificados: {0}</msg8>
+    <msg9>Se han deshecho todos los cambios debido a un error al aplicar las reglas</msg9>
+    <msg10>Objetos modificados: {0}, bloques procesados: {1}</msg10>
+    <msg11>Omitidos: {0}</msg11>
+    <msg12>Omitidos en capas bloqueadas: {0}</msg12>
+    <msg13>Errores: {0}</msg13>
+    <msg14>Seleccionados: {0}</msg14>
+    <msg15>No se han encontrado objetos</msg15>
+    <msg16>Última ejecución · {0}</msg16>
+    <msg17>Una regla sin condiciones se aplica a todos los objetos del tipo especificado</msg17>
+    <msg18>Añada las propiedades que desee cambiar</msg18>
+    <msg19>Añada un desplazamiento o una rotación</msg19>
+    <msg20>Estos ajustes se aplican a todas las configuraciones</msg20>
+    <msg21>Esta configuración se creó en una versión más reciente del complemento. Actualice el complemento para editarla o aplicarla</msg21>
+    <msg22>Añada la primera regla</msg22>
+    <msg23>Cree o seleccione una configuración</msg23>
+    <err1>Los atributos de varias líneas solo admiten las opciones de justificación del texto de líneas múltiples</err1>
+    <err2>Eje desconocido</err2>
+    <err3>No se pueden aplicar reglas con errores</err3>
+    <err4>No se han guardado las configuraciones. Algunas se crearon en una versión más reciente del complemento. Al guardarlas podrían perderse datos</err4>
+    <err5>Actualice el complemento para aplicar esta configuración</err5>
+    <err6>Corrija los errores de las reglas antes de aplicarlas</err6>
+    <err7>La capa "{0}" está bloqueada</err7>
+    <err8>Este tipo de objeto no está disponible</err8>
+    <err9>Ya hay una regla sin condiciones para este tipo más arriba en la lista</err9>
+    <err10>Esta propiedad no está disponible para el tipo de objeto seleccionado</err10>
+    <err11>Esta regla ya incluye esta acción</err11>
+    <err12>Esta propiedad ya está definida en esta regla</err12>
+    <err13>El valor no es válido para esta propiedad</err13>
+    <err14>No se ha indicado ningún nombre</err14>
+    <err15>El valor debe ser mayor que cero</err15>
+    <err16>El valor debe ser distinto de cero</err16>
+    <err17>El valor está fuera del intervalo permitido</err17>
+    <err18>Operador de grupo desconocido</err18>
+    <err19>No se puede usar el operador seleccionado con esta propiedad</err19>
+    <err20>Número de valores incorrecto</err20>
+    <err21>Añada una condición o elimine el grupo vacío</err21>
+    <err22>Este punto de referencia no está disponible para el tipo de objeto seleccionado</err22>
+    <err23>Seleccione el eje X, Y o Z</err23>
+    <err24>Nombre de capa no válido "{0}"</err24>
+    <err25>El valor debe ser un número entero</err25>
+    <err26>Número máximo de acciones de este tipo por regla: {0}</err26>
+    <err27>La capa "{0}" no existe en el dibujo</err27>
+    <err28>El tipo de línea "{0}" no existe en el dibujo</err28>
+    <err29>El estilo de texto "{0}" no existe en el dibujo</err29>
+    <err30>No se ha encontrado el patrón de sombreado "{0}"</err30>
+    <err31>El estilo de cota "{0}" no existe en el dibujo</err31>
+    <err32>El estilo de directriz múltiple "{0}" no existe en el dibujo</err32>
+    <err33>El estilo de línea múltiple "{0}" no existe en el dibujo</err33>
+    <err34>El estilo de tabla "{0}" no existe en el dibujo</err34>
+    <err35>"{0}" no existe en el dibujo</err35>
+  </mpBatchModify>
+</ModPlus>
