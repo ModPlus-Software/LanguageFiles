@@ -1,0 +1,24 @@
+﻿<!-- todo: подумать над наименованием -->
+<!-- todo: доделать -->
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:vm="clr-namespace:LangFilesEditor.AutoTranslation.UI.PublicAPI"
+                    xmlns:publicWpf="clr-namespace:LangFilesEditor.AutoTranslation.UI.PublicWpf">
+    
+    <publicWpf:TranslationKeyBindingsVM x:Key="TranslationKeyBindingsVm"/>
+    
+    <KeyBinding x:Key="QuickWordTranslation"
+                Key="{Binding Path=QuickWordTranslationKey, Source={StaticResource TranslationKeyBindingsVm}}"
+                Modifiers="{Binding Path=QuickWordTranslationModifier, Source={StaticResource TranslationKeyBindingsVm}}"
+                Command="{Binding Path=TranslateWordCommand, Source={StaticResource TranslationKeyBindingsVm}}"/>
+    
+    <KeyBinding x:Key="QuickItemTranslation"
+                Key="{Binding Path=QuickItemTranslationKey, Source={StaticResource TranslationKeyBindingsVm}}"
+                Modifiers="{Binding Path=QuickItemTranslationModifier, Source={StaticResource TranslationKeyBindingsVm}}"
+                Command="{Binding Path=TranslateItemCommand, Source={StaticResource TranslationKeyBindingsVm}}"/>
+
+    <KeyBinding x:Key="QuickNodeTranslation"
+                Key="{Binding Path=QuickNodeTranslationKey, Source={StaticResource TranslationKeyBindingsVm}}"
+                Modifiers="{Binding Path=QuickNodeTranslationModifier, Source={StaticResource TranslationKeyBindingsVm}}"
+                Command="{Binding Path=TranslateNodeCommand, Source={StaticResource TranslationKeyBindingsVm}}"/>
+</ResourceDictionary>

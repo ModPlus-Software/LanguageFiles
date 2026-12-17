@@ -1,4 +1,6 @@
-﻿namespace LangFilesEditor;
+﻿using LangFilesEditor.AutoTranslation.UI.PublicAPI;
+
+namespace LangFilesEditor;
 
 using JetBrains.Annotations;
 using Structure;
@@ -269,6 +271,33 @@ internal partial class MainContext(MainWindow mainWindow) : ObservableObject
         }
     }), _ => SelectedNode != null);
 
+    public ICommand AutoTranslation => new RelayCommand(() =>
+    {
+        // todo: переделать в обёртку SafeExecute
+        try
+        {
+            new Translation().ShowTranslationWindow(SelectedNode);
+        }
+        catch (Exception ex)
+        {
+            MessageBox.Show($"Ошибка при запуске перевода: {ex.Message}\n{ex.StackTrace}", "Error", MessageBoxButton.OK, MessageBoxImage.Error);
+        }
+    });
+    
+    // public ICommand AutoTranslation => new RelayCommand(() => Utils.SafeExecute(() =>
+    // {
+    //     new Translation().ShowTranslationWindow(SelectedNode);
+    // }), _ => SelectedNode != null);
+    
+    /// <summary>
+    /// Открыть окно настройки горячих клавиш.
+    /// </summary>
+    public ICommand OpenHotkeySettingsCommand => new RelayCommand(() => Utils.SafeExecute(() =>
+    {
+        // todo: добавить привязку к кнопке в основном окне xaml
+        new Translation().ShowTranslationWindow(SelectedNode);
+    }));
+    
     /// <summary>
     /// Copy row to clipboard
     /// </summary>

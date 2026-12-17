@@ -4,7 +4,7 @@ using System.Collections.ObjectModel;
 using System.ComponentModel;
 using System.Windows.Media;
 
-internal class Item : ObservableObject
+public class Item : ObservableObject
 {
     private string _name;
     private bool _isVisible = true;

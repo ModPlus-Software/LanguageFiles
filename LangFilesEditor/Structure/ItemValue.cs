@@ -1,6 +1,6 @@
 ﻿namespace LangFilesEditor.Structure;
 
-internal class ItemValue : ObservableObject
+public class ItemValue : ObservableObject
 {
     private string _value;
     

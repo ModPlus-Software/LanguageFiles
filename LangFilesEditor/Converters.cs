@@ -36,3 +36,20 @@ public class NodeVisibilityConverter : IMultiValueConverter
     public object[] ConvertBack(object value, Type[] targetTypes, object parameter, CultureInfo culture)
         => null;
 }
+
+public class InvertedBooleanToVisibilityConverter : IValueConverter
+{
+    public object Convert(object value, Type targetType, object parameter, CultureInfo culture)
+    {
+        if (value is bool b)
+            return b ? System.Windows.Visibility.Collapsed : System.Windows.Visibility.Visible;
+        return System.Windows.Visibility.Visible;
+    }
+
+    public object ConvertBack(object value, Type targetType, object parameter, CultureInfo culture)
+    {
+        if (value is System.Windows.Visibility v)
+            return v != System.Windows.Visibility.Visible;
+        return false;
+    }
+}

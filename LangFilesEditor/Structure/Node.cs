@@ -4,7 +4,7 @@ using System.Collections.ObjectModel;
 using System.Collections.Specialized;
 using System.Windows.Input;
 
-internal class Node : ObservableObject
+public class Node : ObservableObject
 {
     private bool _hasIncorrectData;
     private string _searchString;

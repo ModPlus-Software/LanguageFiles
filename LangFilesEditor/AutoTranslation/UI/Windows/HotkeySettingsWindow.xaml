@@ -1,0 +1,93 @@
+ <Window x:Class="LangFilesEditor.AutoTranslation.UI.Windows.HotkeySettingsWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Сочетания клавиш для перевода"
+        Width="450"
+        Height="180"
+        WindowStartupLocation="CenterOwner"
+        WindowStyle="ToolWindow">
+    <Grid Margin="16">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+
+        <Grid Grid.Row="0"
+            Margin="0,0,0,8">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="200" />
+            </Grid.ColumnDefinitions>
+            <TextBlock Grid.Column="0"
+                VerticalAlignment="Center"
+                Text="Перевести item (без текущей ячейки):" 
+                TextWrapping="Wrap" />
+            <TextBox x:Name="TbTranslateItem" 
+                Grid.Column="1" 
+                Margin="4,0" 
+                Padding="4" 
+                IsReadOnly="True"
+                PreviewKeyDown="HotkeyBox_PreviewKeyDown" 
+                Text="{Binding QuickItemTranslationDisplay, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
+                Tag="TranslateItem" />
+        </Grid>
+
+        <Grid Grid.Row="1"
+            Margin="0,0,0,8">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="200" />
+            </Grid.ColumnDefinitions>
+            <TextBlock Grid.Column="0"
+                VerticalAlignment="Center"
+                Text="Перевести выделенное слово:"
+                TextWrapping="Wrap" />
+            <TextBox x:Name="TbTranslateWord"
+                Grid.Column="1"
+                Margin="4,0"
+                Padding="4"
+                IsReadOnly="True"
+                PreviewKeyDown="HotkeyBox_PreviewKeyDown"
+                Text="{Binding QuickWordTranslationDisplay, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
+                Tag="TranslateWord" />
+        </Grid>
+
+        <Grid Grid.Row="2"
+            Margin="0,0,0,8">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="200" />
+            </Grid.ColumnDefinitions>
+            <TextBlock Grid.Column="0"
+            VerticalAlignment="Center"
+            Text="Перевести всю node:"
+            TextWrapping="Wrap" />
+            <TextBox x:Name="TbTranslateNode"
+            Grid.Column="1"
+            Margin="4,0"
+            Padding="4"
+            IsReadOnly="True"
+            PreviewKeyDown="HotkeyBox_PreviewKeyDown"
+            Text="{Binding QuickNodeTranslationDisplay, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
+            Tag="TranslateNode" />
+        </Grid>
+
+        <StackPanel Grid.Row="3"
+            HorizontalAlignment="Right"
+            Orientation="Horizontal"
+            Margin="0,12,0,0">
+            <Button Content="ОК"
+                IsDefault="True"
+                Click="Ok_OnClick"
+                Margin="4"
+                Padding="12,4" />
+            <Button Content="Отмена"
+                IsCancel="True"
+                Click="Cancel_OnClick"
+                Margin="4"
+                Padding="12,4" />
+        </StackPanel>
+    </Grid>
+</Window>

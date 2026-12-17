@@ -1,0 +1,53 @@
+<Window x:Class="LangFilesEditor.AutoTranslation.UI.Windows.ApiKeyInputWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        Title="Введите API-ключ"
+        SizeToContent="Height"
+        Width="400"
+        MinWidth="320"
+        MaxWidth="500"
+        WindowStartupLocation="CenterOwner"
+        WindowStyle="ToolWindow"
+        mc:Ignorable="d">
+    <Window.Resources>
+        <Style TargetType="{x:Type Button}">
+            <Setter Property="Margin" Value="4" />
+            <Setter Property="Padding" Value="8 4" />
+        </Style>
+    </Window.Resources>
+
+    <Grid Margin="12">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+
+        <StackPanel Grid.Row="0"
+            Margin="0,0,0,8">
+            <TextBlock Margin="0,0,0,4"
+                Text="API-ключ не найден. Введите ключ для выбранного сервиса:"
+                TextWrapping="Wrap" />
+            <TextBox Name="TbApiKey"
+                MinWidth="200"
+                MaxWidth="460"
+                MinHeight="24"
+                Padding="4"
+                TextWrapping="Wrap"
+                VerticalScrollBarVisibility="Auto" />
+        </StackPanel>
+
+        <StackPanel Grid.Row="1"
+            HorizontalAlignment="Right"
+            Orientation="Horizontal">
+            <Button Name="BtnOk"
+            Content="ОК"    
+            IsDefault="True"
+            Click="Ok_OnClick" />
+            <Button Content="Отмена"
+                IsCancel="True"
+                Click="Cancel_OnClick" />
+        </StackPanel>
+    </Grid>
+</Window>
