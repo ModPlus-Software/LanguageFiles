@@ -1,5 +1,6 @@
 namespace LangFilesEditor.UI.Windows.MainWindow;
 
+using System.Collections.ObjectModel;
 using Core.Abstractions;
 using Core.Application;
 using Helpers;
@@ -139,7 +140,7 @@ public class MainWindowVM : ObservableObject
         _bootstrap.ExtensionHost.RegisterToolbarCommand(command);
 
     /// <inheritdoc />
-    public IReadOnlyList<LangFilesEditorToolbarCommand> ToolbarCommands => _bootstrap.ExtensionHost.ToolbarCommands;
+    public ObservableCollection<LangFilesEditorToolbarCommand> ToolbarCommands => _bootstrap.ExtensionHost.ToolbarCommands;
 
     /// <summary>
     /// Начальная загрузка каталога модулей всех domain и фоновое сканирование диагностики базы.

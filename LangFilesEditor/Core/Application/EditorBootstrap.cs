@@ -27,7 +27,7 @@ public sealed class EditorBootstrap
         Diagnostics = new EditorDiagnosticsService(OperationTracker);
         Diagnostics.AttachToSession(Store, Workspace);
         var extensionSession = new ExtensionSessionAdapter(Store, Workspace);
-        ExtensionHost = new ExtensionHost(extensionSession, Store, ModuleEditor, Operations, Diagnostics, extensions);
+        ExtensionHost = new ExtensionHost(extensionSession, Workspace, Store, ModuleEditor, Operations, Diagnostics, extensions);
     }
 
     /// <summary>

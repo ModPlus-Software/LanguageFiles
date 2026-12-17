@@ -1,3 +1,4 @@
+using System.Collections.ObjectModel;
 using LangFilesEditor.Models;
 
 namespace LangFilesEditor.UI.Windows.MainWindow;
@@ -51,7 +52,7 @@ public class ToolBarVM : ObservableObject
         IEditorWorkspace workspace,
         IEditorSession session,
         Action requestCloseWithoutSave,
-        IReadOnlyList<LangFilesEditorToolbarCommand> extensionCommands = null)
+        ObservableCollection<LangFilesEditorToolbarCommand> extensionCommands = null)
     {
         _dialogService = dialogService;
         _requestCloseWithoutSave = requestCloseWithoutSave;
@@ -81,7 +82,7 @@ public class ToolBarVM : ObservableObject
     /// <summary>
     /// Команды, зарегистрированные расширениями.
     /// </summary>
-    public IReadOnlyList<LangFilesEditorToolbarCommand> ExtensionCommands { get; }
+    public ObservableCollection<LangFilesEditorToolbarCommand> ExtensionCommands { get; }
 
     private bool HasSelectedModule => _workspace.SelectedModule != null;
 

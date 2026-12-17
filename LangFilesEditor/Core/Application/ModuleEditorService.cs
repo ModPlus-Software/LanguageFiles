@@ -75,4 +75,15 @@ public sealed class ModuleEditorService : IModuleEditor
 
         dispatcher.Invoke(action);
     }
+
+    /// <inheritdoc />
+    public void ReplaceTranslationEntries(Module module, IReadOnlyList<TranslationEntry> entries) =>
+        RunOnUiThread(() =>
+        {
+            module.ClearTranslationEntries();
+            foreach (var entry in entries)
+            {
+                module.AddTranslationEntry(entry, TranslationEntryAddSource.ExternalLoader);
+            }
+        });
 }

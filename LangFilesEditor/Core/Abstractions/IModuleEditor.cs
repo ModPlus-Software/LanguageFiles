@@ -30,4 +30,11 @@ public interface IModuleEditor
     /// <param name="module">Модуль, в который выполняется добавление переводов.</param>
     /// <param name="entries">Строки перевода для добавления или частичного обновления существующих.</param>
     void MergeTranslationEntries(Module module, IReadOnlyList<TranslationEntry> entries);
+
+    /// <summary>
+    /// Полностью заменяет строки перевода в модуле.
+    /// </summary>
+    /// <param name="module">Модуль.</param>
+    /// <param name="entries">Новый список строк перевода.</param>
+    void ReplaceTranslationEntries(Module module, IReadOnlyList<TranslationEntry> entries);
 }

@@ -1,5 +1,6 @@
 namespace LangFilesEditor.Core.Application;
 
+using System.Collections.ObjectModel;
 using Abstractions;
 using Services;
 
@@ -8,12 +9,15 @@ using Services;
 /// </summary>
 public sealed class ExtensionHost : IExtensionHost
 {
-    private readonly List<LangFilesEditorToolbarCommand> _toolbarCommands = [];
+    private readonly ObservableCollection<LangFilesEditorToolbarCommand> _toolbarCommands = [];
+
+    private readonly IEditorWorkspace _workspace;
 
     /// <summary>
     /// Хостит расширения и вызывает <see cref="ILangFilesEditorExtension.Register"/> для каждого расширения.
     /// </summary>
     /// <param name="session">Узкий read-only срез сессии для расширений.</param>
+    /// <param name="workspace">Рабочая область для управления выбором.</param>
     /// <param name="commands">Реализация команд сохранения.</param>
     /// <param name="moduleEditor">Сервис мутации модулей и entries.</param>
     /// <param name="operations">Сервис фоновых операций с progress bar.</param>
@@ -21,6 +25,7 @@ public sealed class ExtensionHost : IExtensionHost
     /// <param name="extensions">Набор подключаемых расширений.</param>
     public ExtensionHost(
         IExtensionEditorSession session,
+        IEditorWorkspace workspace,
         IEditorCommands commands,
         IModuleEditor moduleEditor,
         BackgroundOperationService operations,
@@ -28,6 +33,7 @@ public sealed class ExtensionHost : IExtensionHost
         IEnumerable<ILangFilesEditorExtension> extensions)
     {
         Session = session;
+        _workspace = workspace;
         Commands = commands;
         Modules = moduleEditor;
         Operations = operations;
@@ -61,6 +67,11 @@ public sealed class ExtensionHost : IExtensionHost
     public void RegisterToolbarCommand(LangFilesEditorToolbarCommand command) => _toolbarCommands.Add(command);
 
     /// <inheritdoc />
-    public IReadOnlyList<LangFilesEditorToolbarCommand> ToolbarCommands => _toolbarCommands;
+    public void SelectDomain(Models.Domain domain) => _workspace.SelectedDomain = domain;
 
+    /// <inheritdoc />
+    public void SelectModule(Models.Module module) => _workspace.SelectedModule = module;
+
+    /// <inheritdoc />
+    public ObservableCollection<LangFilesEditorToolbarCommand> ToolbarCommands => _toolbarCommands;
 }
