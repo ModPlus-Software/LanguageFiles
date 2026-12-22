@@ -29,6 +29,8 @@
 In most cases, AutoCAD supports hatch pattern names made up only of Latin letters, digits, and permitted special characters.
 Using other characters may corrupt the resulting hatch pattern file.
 If the hatch pattern is not listed as available in AutoCAD after you save it, you probably need to change your operating system’s encoding settings ("Language for non-Unicode programs" in Windows)</tlt2>
+    <tlt3>This name is already in use. It will be changed when you save</tlt3>
+    <tlt4>The hatch pattern name cannot be empty</tlt4>
     <b1>Create a hatch</b1>
     <b2>Create a copy</b2>
     <e1>Error saving the file</e1>
@@ -39,7 +41,7 @@ If the hatch pattern is not listed as available in AutoCAD after you save it, yo
     <e6>Error reading the hatch file</e6>
     <e7>The hatch file could not be saved</e7>
     <e8>The hatch unit size must be a positive number</e8>
-    <e9>The hatch name is empty or already taken:</e9>
+    <e9>The hatch pattern name is empty or contains invalid characters</e9>
     <e10>Could not add the hatch folder to the AutoCAD search paths. Add it manually:</e10>
     <tbh1>From objects</tbh1>
     <tbh2>By area</tbh2>
@@ -63,7 +65,9 @@ If the hatch pattern is not listed as available in AutoCAD after you save it, yo
     <h33>Invert selection</h33>
     <q3>Delete selected hatches? Number:</q3>
     <q4>Delete hatch pattern "{0}"?</q4>
+    <q5>Some hatch pattern names are already in use. They will be changed when you save. Continue?</q5>
     <h34>Copy selected hatches</h34>
     <h35>Duplicate hatch</h35>
+    <h36>This PAT file contains multiple hatch patterns. You cannot edit or insert these patterns</h36>
   </mpPatterns>
 </ModPlus>
