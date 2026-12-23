@@ -18,17 +18,24 @@
     <h17>Nenhuma hachura selecionada</h17>
     <h18>Ajustar a unidade de hachura ao desenho</h18>
     <h19>Tornar a linha contínua</h19>
-    <h20>O contorno da unidade se ajusta aos limites do desenho e os recuos são zerados. As próprias linhas não mudam — apenas o contorno se desloca.</h20>
+    <h20>O contorno é ajustado às dimensões do desenho e os recuos são zerados. O intervalo de repetição do padrão de hachura é recalculado com base nas novas dimensões do contorno</h20>
     <h21>O ciclo de traços é removido da linha: em vez de traços repetidos, ela fica contínua. Aplica-se à linha selecionada no desenho ou na tabela.</h21>
     <msg1>Indique o primeiro vértice do retângulo:</msg1>
     <msg2>Indique o segundo ponto:</msg2>
     <msg3>Indique um ponto dentro da área a ser hachurada:</msg3>
     <msg4>Selecione os objetos a serem processados:</msg4>
+    <msg5>Não foi possível processar alguns objetos. Objetos ignorados — {0}</msg5>
+    <msg6>O padrão de hachura não foi criado porque nenhum objeto adequado foi encontrado. Objetos ignorados — {0}</msg6>
     <tlt1>Dimensão máxima da área:</tlt1>
     <tlt2>Dependendo das configurações atuais do sistema, o AutoCAD pode não exibir o nome deste modelo de hachura.
 Na maioria dos casos, o AutoCAD aceita apenas nomes de modelos de hachura compostos por letras latinas, dígitos e caracteres especiais permitidos.
 O uso de outros caracteres pode danificar o arquivo de modelo de hachura durante a criação.
 Se o modelo de hachura não aparecer entre os disponíveis no AutoCAD após ser salvo, provavelmente será necessário alterar as configurações de codificação do sistema operacional ("Idioma para programas não-Unicode" no Windows)</tlt2>
+    <tlt3>Este nome já está em uso. Ele será alterado ao salvar</tlt3>
+    <tlt4>O nome do padrão de hachura não pode estar vazio</tlt4>
+    <tlt5>O nome do padrão de hachura no arquivo PAT não corresponde ao nome do arquivo. Para inserir o padrão, corrija o nome e salve as alterações ou crie uma cópia</tlt5>
+    <tlt6>O nome do padrão de hachura não corresponde ao nome do arquivo PAT. Não é possível inserir o padrão.
+Clique em "Aplicar" para que o arquivo passe a ter o nome do padrão de hachura ou crie uma cópia</tlt6>
     <b1>Criar uma hachura</b1>
     <b2>Criar uma cópia</b2>
     <e1>Erro ao salvar o arquivo</e1>
@@ -39,13 +46,11 @@ Se o modelo de hachura não aparecer entre os disponíveis no AutoCAD após ser 
     <e6>Erro ao ler o arquivo de hachura</e6>
     <e7>Não foi possível salvar o arquivo de hachura</e7>
     <e8>O tamanho da unidade de hachura deve ser positivo</e8>
-    <e9>O nome da hachura está vazio ou já está em uso:</e9>
+    <e9>O nome do padrão de hachura está vazio ou contém caracteres inválidos</e9>
     <e10>Não foi possível adicionar a pasta de hachuras aos caminhos de pesquisa do AutoCAD. Adicione-a manualmente:</e10>
     <tbh1>Dos objetos</tbh1>
     <tbh2>Por região</tbh2>
     <tbh4>Excluir as hachuras selecionadas</tbh4>
-    <tbh6>Abrir no Bloco de Notas</tbh6>
-    <tbh7>Cópia da selecionada</tbh7>
     <c1>Nova hachura</c1>
     <c2>Criada a partir de objetos do AutoCAD em um ponto</c2>
     <q1>Salvar a hachura</q1>
@@ -63,7 +68,9 @@ Se o modelo de hachura não aparecer entre os disponíveis no AutoCAD após ser 
     <h33>Inverter a seleção</h33>
     <q3>Excluir as hachuras selecionadas? Número:</q3>
     <q4>Excluir o padrão de hachura "{0}"?</q4>
+    <q5>Alguns nomes de padrões de hachura já estão em uso. Eles serão alterados ao salvar. Deseja continuar?</q5>
     <h34>Copiar as hachuras selecionadas</h34>
     <h35>Duplicar a hachura</h35>
+    <h36>Este arquivo PAT contém vários padrões de hachura. Não é possível editar nem inserir esses padrões</h36>
   </mpPatterns>
 </ModPlus>

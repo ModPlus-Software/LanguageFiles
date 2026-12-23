@@ -18,17 +18,24 @@
     <h17>No hay ningún sombreado seleccionado</h17>
     <h18>Ajustar la unidad de sombreado al dibujo</h18>
     <h19>Hacer la línea continua</h19>
-    <h20>El marco de la unidad se ajusta a los límites del dibujo y los sangrados se ponen a cero. Las líneas no cambian: solo se mueve el marco.</h20>
+    <h20>El marco se ajusta a las dimensiones del dibujo y los sangrados se ponen a cero. El intervalo de repetición del patrón de sombreado se vuelve a calcular según las nuevas dimensiones del marco</h20>
     <h21>Se elimina el ciclo de trazos de la línea: en lugar de trazos repetidos queda una línea continua. Se aplica a la línea seleccionada en el dibujo o en la tabla.</h21>
     <msg1>Indica el primer vértice del rectángulo:</msg1>
     <msg2>Selecciona el segundo punto:</msg2>
     <msg3>Selecciona un punto dentro del área que deseas sombrear: </msg3>
     <msg4>Selecciona los objetos que deseas editar:</msg4>
+    <msg5>No se pudieron procesar algunos objetos. Objetos omitidos — {0}</msg5>
+    <msg6>No se creó el patrón de sombreado porque no se encontró ningún objeto adecuado. Objetos omitidos — {0}</msg6>
     <tlt1>Tamaño máximo del área:</tlt1>
     <tlt2>Según la configuración actual del sistema, es posible que AutoCAD no muestre el nombre de este patrón de sombreado.
 En la mayoría de los casos, AutoCAD solo admite nombres de patrones de sombreado compuestos por letras latinas, dígitos y caracteres especiales permitidos.
 El uso de otros caracteres puede dañar el archivo de patrón de sombreado al crearlo.
 Si el patrón de sombreado no aparece entre los disponibles en AutoCAD después de guardarlo, probablemente deba cambiar la configuración de codificación del sistema operativo ("Idioma para programas no Unicode" en Windows)</tlt2>
+    <tlt3>Este nombre ya está en uso. Se cambiará al guardar</tlt3>
+    <tlt4>El nombre del patrón de sombreado no puede estar vacío</tlt4>
+    <tlt5>El nombre del patrón de sombreado del archivo PAT no coincide con el nombre del archivo. Para insertar el patrón, corrija el nombre y guarde los cambios o cree una copia</tlt5>
+    <tlt6>El nombre del patrón de sombreado no coincide con el nombre del archivo PAT. No se puede insertar el patrón.
+Haga clic en "Aplicar" para cambiar el nombre del archivo por el del patrón de sombreado o cree una copia</tlt6>
     <b1>Crear un sombreado</b1>
     <b2>Crear una copia</b2>
     <e1>Error al guardar el archivo</e1>
@@ -39,13 +46,11 @@ Si el patrón de sombreado no aparece entre los disponibles en AutoCAD después 
     <e6>Error al leer el archivo de sombreado</e6>
     <e7>No se ha podido guardar el archivo de sombreado</e7>
     <e8>El tamaño de la unidad de sombreado debe ser positivo</e8>
-    <e9>El nombre del sombreado está vacío o ya está en uso:</e9>
+    <e9>El nombre del patrón de sombreado está vacío o contiene caracteres no válidos</e9>
     <e10>No se ha podido añadir la carpeta de sombreados a las rutas de búsqueda de AutoCAD. Añádela manualmente:</e10>
     <tbh1>A partir de objetos</tbh1>
     <tbh2>Por área</tbh2>
     <tbh4>Eliminar los sombreados seleccionados</tbh4>
-    <tbh6>Abrir en el bloc de notas</tbh6>
-    <tbh7>Copia de la seleccionada</tbh7>
     <c1>Nuevo sombreado</c1>
     <c2>Creado a partir de objetos de AutoCAD en un punto</c2>
     <q1>¿Guardar el sombreado</q1>
@@ -63,7 +68,9 @@ Si el patrón de sombreado no aparece entre los disponibles en AutoCAD después 
     <h33>Invertir la selección</h33>
     <q3>¿Eliminar los sombreados seleccionados? Número:</q3>
     <q4>¿Eliminar el patrón de sombreado "{0}"?</q4>
+    <q5>Algunos nombres de patrones de sombreado ya están en uso. Se cambiarán al guardar. ¿Desea continuar?</q5>
     <h34>Copiar los sombreados seleccionados</h34>
     <h35>Duplicar el sombreado</h35>
+    <h36>Este archivo PAT contiene varios patrones de sombreado. No se pueden editar ni insertar estos patrones</h36>
   </mpPatterns>
 </ModPlus>

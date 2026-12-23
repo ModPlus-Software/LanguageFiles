@@ -18,17 +18,24 @@
     <h17>No hatch selected</h17>
     <h18>Shrink the hatch unit to the drawing</h18>
     <h19>Make the line continuous</h19>
-    <h20>The unit frame is set to the bounds of the drawing and the indents are reset. The lines themselves do not change — only the frame moves.</h20>
+    <h20>The frame is adjusted to fit the drawing extents and the indents are set to zero. The repeat distance of the hatch pattern is recalculated from the new frame dimensions</h20>
     <h21>The dash cycle is removed from the line: instead of repeating dashes it becomes a continuous line. Applies to the line selected in the drawing or in the table.</h21>
     <msg1>Specify the first point of the rectangle:</msg1>
     <msg2>Specify the second point:</msg2>
     <msg3>Specify a point inside the area to be shaded: </msg3>
     <msg4>Select the objects to be processed:</msg4>
+    <msg5>Some objects could not be processed. Objects skipped — {0}</msg5>
+    <msg6>The hatch pattern was not created because no suitable objects were found. Objects skipped — {0}</msg6>
     <tlt1>Maximum area size:</tlt1>
     <tlt2>Depending on your current system settings, AutoCAD may not display this hatch pattern name.
 In most cases, AutoCAD supports hatch pattern names made up only of Latin letters, digits, and permitted special characters.
 Using other characters may corrupt the resulting hatch pattern file.
 If the hatch pattern is not listed as available in AutoCAD after you save it, you probably need to change your operating system’s encoding settings ("Language for non-Unicode programs" in Windows)</tlt2>
+    <tlt3>This name is already in use. It will be changed when you save</tlt3>
+    <tlt4>The hatch pattern name cannot be empty</tlt4>
+    <tlt5>The hatch pattern name in the PAT file does not match the file name. To insert the pattern, correct the name and save your changes or create a copy</tlt5>
+    <tlt6>The hatch pattern name does not match the PAT file name. You cannot insert the pattern.
+Click "Apply" to rename the file to match the hatch pattern name, or create a copy</tlt6>
     <b1>Create a hatch</b1>
     <b2>Create a copy</b2>
     <e1>Error saving the file</e1>
@@ -39,13 +46,11 @@ If the hatch pattern is not listed as available in AutoCAD after you save it, yo
     <e6>Error reading the hatch file</e6>
     <e7>The hatch file could not be saved</e7>
     <e8>The hatch unit size must be a positive number</e8>
-    <e9>The hatch name is empty or already taken:</e9>
+    <e9>The hatch pattern name is empty or contains invalid characters</e9>
     <e10>Could not add the hatch folder to the AutoCAD search paths. Add it manually:</e10>
     <tbh1>From objects</tbh1>
     <tbh2>By area</tbh2>
     <tbh4>Delete selected hatches</tbh4>
-    <tbh6>Open in Notepad</tbh6>
-    <tbh7>A copy of the selected</tbh7>
     <c1>New Hatching</c1>
     <c2>Created from AutoCAD objects at a point</c2>
     <q1>Save pattern</q1>
@@ -63,7 +68,9 @@ If the hatch pattern is not listed as available in AutoCAD after you save it, yo
     <h33>Invert selection</h33>
     <q3>Delete selected hatches? Number:</q3>
     <q4>Delete hatch pattern "{0}"?</q4>
+    <q5>Some hatch pattern names are already in use. They will be changed when you save. Continue?</q5>
     <h34>Copy selected hatches</h34>
     <h35>Duplicate hatch</h35>
+    <h36>This PAT file contains multiple hatch patterns. You cannot edit or insert these patterns</h36>
   </mpPatterns>
 </ModPlus>
